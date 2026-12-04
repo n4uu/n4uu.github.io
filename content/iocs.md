@@ -6,6 +6,17 @@ build:
 
 Everything here was reported to [abuse.ch](https://abuse.ch/) (ThreatFox, URLhaus, MalwareBazaar) under this handle. Values are defanged; each post links a CSV.
 
+## OtterCandy fake-interview chain and its Polygon resolvers (2026-09 to 2026-12)
+
+| Indicator | Role | Platform |
+| --- | --- | --- |
+| `0x4917f0f44be927e6e8b5e4c904a9dd98bfae8b76`, `0x5c00998365a57cd53ab5ea2963689a158dff6301`, `0x1a9700e5d74f64429594df53efcb6bc8c3936cb5`, `0x05a071fcccb797cff4eedce28d0ae9c01444dc1a`, `0xf4da4843ded8e82f3e7bd25290f4445000a4c4dd` | Polygon C2 resolvers, team1, team2, team3, team9, team10 | [live page](/deaddrops/#polygon) |
+| `0xb5a3db644aad5124b17bf96c3782d5d7623b89fd` | Polygon resolver read by PrintHost.exe | [live page](/deaddrops/#polygon) |
+| `0x62306bbaac0508d3be1647adeadc74ca43cacb41` | paid the five team deployers | [live page](/deaddrops/#polygon) |
+| `13.140.43[.]225:5000`, `13.140.43[.]237:5000`, `13.140.40[.]208:5000`, `13.140.40[.]214:5000`, `45.59.163[.]43:5000`, `165.140.86[.]57:5000`, `66.235.168[.]14:5000`, `66.235.168[.]152:7200` | earlier and current panels that were on no feed | ThreatFox |
+
+The rest, every contract write with its block and transaction included, is in the [CSV](/iocs/ottercandy-polygon-address-book.csv) and the [live CSV](/iocs/ottercandy-resolvers-live.csv).
+
 ## PolinRider after TRON (2026-10 to 2026-11)
 
 | Indicator | Role | Platform |

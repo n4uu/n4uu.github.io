@@ -2,10 +2,10 @@
 {{- $defang := `\.(\d+)$` -}}
 {{- with site.Data.deaddrops -}}
 <p class="meta">Read from the chains on {{ (time .generated).Format "2 January 2006 at 15:04 UTC" }}. The page is rebuilt every six hours.</p>
-<h2 id="nullreceiver">NullReceiver wallets (Ethereum)</h2>
+<h3 id="nullreceiver">NullReceiver wallets (Ethereum)</h3>
 {{- range .nullreceiver }}
 {{- $w := . }}
-<h3><code>{{ .address }}</code></h3>
+<h4><code>{{ .address }}</code></h4>
 <p>{{ .label }}. {{ .pointers }} pointer transactions, {{ .on_schedule }} of them on the 1000-block schedule{{ with .marker }}, padding <code>{{ . }}</code>{{ end }}.
 {{- if .active }} <strong>Active</strong>: last pointer {{ (time .current.last).Format "2 January 15:04 UTC" }}.
 {{- else }}{{ with .current }} Quiet since {{ (time .last).Format "2 January 2006" }}.{{ end }}{{ end }}
@@ -32,10 +32,10 @@
 </table>
 {{- end }}
 {{- end }}
-<h2 id="bsc-index">Ethereum index for BSC stages</h2>
+<h3 id="bsc-index">Ethereum index for BSC stages</h3>
 <p>Since 7 October the loaders find their next stage through an Ethereum wallet instead of TRON. Each pointer is a small transaction (500 wei) to an address whose bytes 0-3 are a BSC block number and byte 4 the position of the stage transaction in that block.</p>
 {{- range .bsc_indexes }}
-<h3><code>{{ .address }}</code></h3>
+<h4><code>{{ .address }}</code></h4>
 <p>{{ .pointers }} pointer transactions, {{ .on_schedule }} of them on the 256-block schedule.{{ if .active }} <strong>Active.</strong>{{ end }}{{ with .error }} Could not be fully read on this build: {{ . }}.{{ end }}</p>
 {{- if .stages }}
 <table>
@@ -48,7 +48,7 @@
 </table>
 {{- end }}
 {{- end }}
-<h2 id="tron">TRON memo indexes</h2>
+<h3 id="tron">TRON memo indexes</h3>
 <table>
 <thead><tr><th>Index</th><th>Role</th><th>Pointers</th><th>Last</th></tr></thead>
 <tbody>
@@ -57,7 +57,7 @@
 {{- end }}
 </tbody>
 </table>
-<h2 id="bsc">BSC stage writer</h2>
+<h3 id="bsc">BSC stage writer</h3>
 {{- range .bsc_writers }}
 <p><code>{{ .address }}</code>: {{ with .error }}could not be read on this build ({{ . }}).{{ else }}next nonce {{ .nonce }}. After nonce {{ .known_nonce }}, the last stage a TRON index points to, <strong>{{ .unaccounted }}</strong> transactions are not pointed to by any index watched here{{ with .indexed }} (the Ethereum index accounts for nonces {{ delimit . ", " }}){{ end }}.{{ end }}</p>
 {{- end }}

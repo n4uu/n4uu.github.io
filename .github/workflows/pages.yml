@@ -45,7 +45,7 @@ jobs:
 
       - name: read the dead drops (public chain APIs only)
         env:
-          PROWL_VERSION: v0.2.1
+          PROWL_VERSION: v0.3.0
         run: |
           set -u
           go install "github.com/n4uu/prowl/cmd/prowl@${PROWL_VERSION}"
@@ -57,6 +57,14 @@ jobs:
           else
             echo "::warning::prowl deaddrop failed; publishing the committed snapshot"
             rm -f data/deaddrops.json.new static/iocs/polinrider-c2-live.csv.new
+          fi
+          # The Polygon resolvers behind the October 2026 fake-interview chain.
+          if "$(go env GOPATH)/bin/prowl" deaddrop -config ottercandy -q -json data/deaddrops_ottercandy.json.new -resolvers-csv static/iocs/ottercandy-resolvers-live.csv.new; then
+            mv data/deaddrops_ottercandy.json.new data/deaddrops_ottercandy.json
+            mv static/iocs/ottercandy-resolvers-live.csv.new static/iocs/ottercandy-resolvers-live.csv
+          else
+            echo "::warning::prowl deaddrop -config ottercandy failed; publishing the committed snapshot"
+            rm -f data/deaddrops_ottercandy.json.new static/iocs/ottercandy-resolvers-live.csv.new
           fi
 
       - uses: actions/configure-pages@v5

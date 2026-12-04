@@ -8,7 +8,7 @@ Waves of the Contagious Interview campaign (also tracked as Famous Chollima, Dec
 
 "Analysed" means I had the samples and went through them statically. "Reported" means someone else published it and I have not checked it against samples yet.
 
-Last updated 21 November 2026.
+Last updated 4 December 2026.
 
 | First seen | Lure and delivery | Payload | Infrastructure | Status |
 | --- | --- | --- | --- | --- |
@@ -16,6 +16,6 @@ Last updated 21 November 2026.
 | 2026-06 | not known | OtterCookie (socket.io RAT with upload modules) | `216.126.225[.]243:8085`, `:8086` | Analysed, [crumble validation](https://github.com/n4uu/crumble#validation-on-real-samples) |
 | 2026-07-10 | cleverstack git hook lure; a Windows batch stage installs a portable Node.js and pulls the backdoor | Node.js raw TCP backdoor, newline-delimited JSON over plain TCP (`281d4d60…`, `6db4c3d2…`) | `5.230.122[.]63:15152`, `cleverstack-ext30341.vercel[.]app` | Analysed, [post](/2026/raw-tcp-backdoor-cleverstack/) |
 | 2026-10-06 | PolinRider: the loaders stop reading TRON and read an Ethereum wallet whose 500-wei transactions point to a BSC block and a position in it | loader stages written by the same BSC account as the RAT builds | `0x596dcc9f…91bb` (Ethereum), BSC writer `0x9bc1…4509`; gas for the NullReceiver bot from `0xf97062cb…` | Analysed, [part 2](/2026/polinrider-tron-to-nullreceiver/), [live](/deaddrops/) |
-| 2026-10-21 | EtherHiding: the loader reads its next stage from a smart contract; NetSupport client dropped later | loader, NetSupport Manager | see the PR | Reported by popkir, [SigmaHQ/sigma#6500](https://github.com/SigmaHQ/sigma/pull/6500) |
+| 2026-10-21 | Fake interview, `~/.vs_cache` loader that reads its C2 from a Polygon contract (EtherHiding); NetSupport client dropped later | OtterCandy RAT 1.5.5, wallet-patching module, PrintHost.exe collector, NetSupport Manager | six resolver contracts on Polygon, one per team plus the collector; current panels e.g. `80.190.73[.]17:5000`, `13.140.43[.]237:5000`, collector `150.241.203[.]68:7200` | Captured and reported by popkir ([SigmaHQ/sigma#6500](https://github.com/SigmaHQ/sigma/pull/6500)); analysed, [post](/2026/ottercandy-polygon-address-book/), [live](/deaddrops/#polygon) |
 | 2026-11-01 | "Settle a payment": 13 fake coding tests, one per language, shipped as archives with `.git` included. A `post-checkout` hook fires on the `git checkout -b candidate/<your-name>` the README asks for | obfuscated loader carrying OtterCookie modules | `parallelchain-labs[.]com`; nine C2 hosts on ports 8085 to 8087, e.g. `144.172.94[.]202`, `172.86.125[.]98` | Analysed, [post](/2026/settle-a-payment-git-hook/) |
 | 2026-11-07 | PolinRider / NullReceiver: EtherHiding JavaScript, some files posing as fonts | loader | `166.88.134[.]62:443` and others on ThreatFox | Reported by iljakrasnjanski, shmulc, Isk0o; six samples analysed, [part 2](/2026/polinrider-tron-to-nullreceiver/#nullreceiver-timed) |

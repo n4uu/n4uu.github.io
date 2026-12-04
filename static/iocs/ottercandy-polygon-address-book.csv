@@ -1,0 +1,67 @@
+type,value,role,first_seen,notes
+sha256,677b85d56283a7c22f7f32350c6d81a7873c6c6afe1ff6b0d5a9608ba9614068,stage 1 dropper (stage1_rising-vercel.js),2026-10-21T18:04:22Z,"writes ~/.vs_cache/main.js, package.json, runs npm install"
+sha256,ada39027d2db8512d4ff2624e827b1ab6ffe3e7e281b1c1325aed85a89364e1f,"stage 2 resolver (main.js), as embedded in stage 1",,not a distributed file: SHA-256 of the string stage 1 writes
+sha256,761e0adb34e6f89ba43fcd65cf861593bfee9319e38e6175394921309e83a254,"RAT 1.5.5, client 309 (stage3_implant.js)",2026-10-21T18:04:40Z,
+sha256,05c138ea816f4ceed7e59be54b7bfe029d6d6c188008657b742f6b0734a5991a,Windows keylogger agent (stage4_win-key-agent.js),2026-10-21T18:04:46Z,default server 13.140.228.125:5056
+sha256,9c059cb372e26258d8c5868265a97dc65daf01009521e558ed0fc450171c4ac4,macOS key and clipboard agent (stage4_mac-key-agent.js),2026-10-21T18:04:51Z,default server 13.140.228.125:5056
+sha256,e499e99aa0c8e1eaf6363ccb77eef74dcaa21f2e8d29bfbfc6c67f8afaf63a58,Linux key agent (stage4_linux-key-agent.js),2026-10-21T18:04:57Z,default server 13.140.228.125:5056
+sha256,655669d80237628859534fd5b69ba0cee33a85cd81ed458c196760644304970c,wallet module (mmc-mco-309.js),2026-10-21T18:05:03Z,"patches MetaMask, Rabby, Trust, Phantom, TronLink in Service Worker/ScriptCache"
+sha256,47a76888121a06bf9d56313b21be269a3b5acb32a7c25c0ef8c4739e219c27ce,App-Bound Encryption DLL (abe_payload.dll),2026-10-21T18:05:09Z,injected into chrome.exe or msedge.exe
+sha256,06aa951ad5384f9af7cbfa10692181cf622effa8d3840d62e3c1f37072465c04,portable NetSupport Manager (nsm-portable.zip),2026-10-21T18:05:16Z,licence NSM1234; gateway written by the RAT
+sha256,b26d4c7211c6adf7a8c94b7dff6786b9d66b4b8561bc5cb224ae34c3df7321a2,collector package (PrintHost.zip),2026-10-21T18:05:22Z,"PrintHost.exe and SpoolHelp.exe identical, version.txt 1.0.5"
+sha256,365315e31354b811f8ea537417ff4e0938862a409be434c9a3ff821d57dff384,"collector (PrintHost.exe, also SpoolHelp.exe)",2026-10-21T18:05:29Z,linked 2026-09-25 10:08:57 UTC; reads 0xb5a3db64... key collector
+polygon_contract,0x4917f0f44be927e6e8b5e4c904a9dd98bfae8b76,"C2 resolver, team1",2026-09-17T13:35:09Z,"owner 0x8c6dbd55ea75d9b3d2fac545ad9ab6b75f90bca6; set(bytes32,string), get(bytes32), UrlSet(bytes32 indexed,string)"
+polygon_contract,0x5c00998365a57cd53ab5ea2963689a158dff6301,"C2 resolver, team2",2026-09-17T13:35:19Z,"owner 0xa3c1564770bb3951e7acdb95cdd9c3be3e30a5e7; set(bytes32,string), get(bytes32), UrlSet(bytes32 indexed,string)"
+polygon_contract,0x1a9700e5d74f64429594df53efcb6bc8c3936cb5,"C2 resolver, team3",2026-09-17T13:35:28Z,"owner 0xe9b2bb01cbde3b8447c57ad4e81627927c16732a; set(bytes32,string), get(bytes32), UrlSet(bytes32 indexed,string)"
+polygon_contract,0x05a071fcccb797cff4eedce28d0ae9c01444dc1a,"C2 resolver, team9",2026-09-17T13:35:37Z,"owner 0x3f2e269d81d34b6bde3962db61806dc003129cbc; set(bytes32,string), get(bytes32), UrlSet(bytes32 indexed,string)"
+polygon_contract,0xf4da4843ded8e82f3e7bd25290f4445000a4c4dd,"C2 resolver, team10",2026-09-17T13:35:46Z,"owner 0x85b3b994e937927aff8f423e3b9c99ddac451547; set(bytes32,string), get(bytes32), UrlSet(bytes32 indexed,string)"
+polygon_contract,0xb5a3db644aad5124b17bf96c3782d5d7623b89fd,"C2 resolver, collector",2026-09-25T10:00:17Z,"owner 0xb8c9ea1136c4ddc8bd96b1f6674c1469546e27dd; set(bytes32,string), get(bytes32), UrlSet(bytes32 indexed,string)"
+polygon_address,0x62306bbaac0508d3be1647adeadc74ca43cacb41,paid the five team deployers 0.9 POL each,2026-09-17T13:25:00Z,funded with 5.0757 POL from 0x749c5d2360433e4b038ff6208ac89c48e40cda63 on 2026-09-10
+polygon_address,0x8c6dbd55ea75d9b3d2fac545ad9ab6b75f90bca6,team1 resolver deployer and owner,2026-09-17T13:35:00Z,paid 0.9 POL by 0x62306bba...cb41
+polygon_address,0xa3c1564770bb3951e7acdb95cdd9c3be3e30a5e7,team2 resolver deployer and owner,2026-09-17T13:35:00Z,paid 0.9 POL by 0x62306bba...cb41
+polygon_address,0xe9b2bb01cbde3b8447c57ad4e81627927c16732a,team3 resolver deployer and owner,2026-09-17T13:35:00Z,paid 0.9 POL by 0x62306bba...cb41
+polygon_address,0x3f2e269d81d34b6bde3962db61806dc003129cbc,team9 resolver deployer and owner,2026-09-17T13:35:00Z,paid 0.9 POL by 0x62306bba...cb41; paid 0.05 and 0.25 POL to the collector deployer on 2026-09-25
+polygon_address,0x85b3b994e937927aff8f423e3b9c99ddac451547,team10 resolver deployer and owner,2026-09-17T13:35:00Z,paid 0.9 POL by 0x62306bba...cb41
+polygon_address,0xb8c9ea1136c4ddc8bd96b1f6674c1469546e27dd,collector resolver deployer and owner,2026-09-25T10:00:00Z,paid by the team9 deployer
+resolver_key,b9f494d3657202f17485afe7292e2aa,get() key for team1,,"contract 0x4917f0f44be927e6e8b5e4c904a9dd98bfae8b76; calldata 0x8eaa6ac0 + key ASCII, zero-padded"
+resolver_key,05052f0c4d6b1c798f3256b331692e6,get() key for team2,,"contract 0x5c00998365a57cd53ab5ea2963689a158dff6301; calldata 0x8eaa6ac0 + key ASCII, zero-padded"
+resolver_key,61d64ce104c85a222cf9006b3087965,get() key for team3,,"contract 0x1a9700e5d74f64429594df53efcb6bc8c3936cb5; calldata 0x8eaa6ac0 + key ASCII, zero-padded"
+resolver_key,883d2e9b94c10faf42a505c6c279d6d,get() key for team9,,"contract 0x05a071fcccb797cff4eedce28d0ae9c01444dc1a; calldata 0x8eaa6ac0 + key ASCII, zero-padded"
+resolver_key,239b398e46344a434af8b4d6387c2cb,get() key for team10,,"contract 0xf4da4843ded8e82f3e7bd25290f4445000a4c4dd; calldata 0x8eaa6ac0 + key ASCII, zero-padded"
+resolver_key,49108f562928ec1785ea3a66c01ffa5,get() key for collector,,"contract 0xb5a3db644aad5124b17bf96c3782d5d7623b89fd; calldata 0x8eaa6ac0 + key ASCII, zero-padded"
+url,hxxp://13.140.43[.]225:5000,"team1 C2, written to 0x4917f0f4...",2026-09-17T13:37:07Z,"block 93964796, tx 0x34a499f0ca8eae2714b0436e855c5a1bb58f85cd307fc271c987b7a8f96e8206"
+url,hxxp://13.140.43[.]225:5000,"team1 C2, written to 0x4917f0f4...",2026-09-18T07:02:04Z,"block 94006594, tx 0xe26015ef1b748989065e7c7a3b81a41a0c37079fb8ee80df5db782979331def7"
+url,hxxp://13.140.228[.]125:5000,"team1 C2, written to 0x4917f0f4...",2026-10-20T01:37:17Z,"block 95836589, tx 0xe65723110d25a0b93723136dee13c47bb97efccdd03539c88d2395bbac825fb8"
+url,hxxp://13.140.43[.]237:5000,"team1 C2, written to 0x4917f0f4...",2026-11-06T23:54:13Z,"block 96869198, tx 0xe349f158e7c1481a2c3832e8ef69d5d8e85adf7220b11faa1fc38766e682935a"
+url,hxxp://45.59.163[.]43:5000,"team2 C2, written to 0x5c009983...",2026-09-17T13:37:25Z,"block 93964808, tx 0x41581371ac0eee8d4e6c41f09304d566a259e24605efa19c0728c7e55c25480f"
+url,hxxp://13.140.40[.]133:5000,"team2 C2, written to 0x5c009983...",2026-09-18T07:03:24Z,"block 94006647, tx 0x66f61bbd9ef30ea64f04230ef0e743c16c3e0aca8032e06b60b0dcfa1326be47"
+url,hxxp://13.140.40[.]133:5000,"team2 C2, written to 0x5c009983...",2026-09-18T07:07:55Z,"block 94006828, tx 0x6f65666ba4bbd4edec9535b0b4075e64eb4f040f5088921fee222f56e5bc84e5"
+url,hxxp://13.140.43[.]237:5000,"team2 C2, written to 0x5c009983...",2026-11-06T23:53:46Z,"block 96869180, tx 0x2406c9d4bf5a73b21e17eea32eb0666c9d03beb48a73de5f3359d9ea7d7db2f8"
+url,hxxp://13.140.40[.]133:5000,"team2 C2, written to 0x5c009983...",2026-11-06T23:54:42Z,"block 96869217, tx 0xf14a2f1a0b4de36e949ce0397ae3ed66588081a1dc7a64797fc81e578a24301c"
+url,hxxp://66.235.168[.]14:5000,"team3 C2, written to 0x1a9700e5...",2026-09-17T13:37:43Z,"block 93964820, tx 0x4f52ccfbd2a4dfd316190b8388891da78fa593483ee8f7a7609b9b2e641b8db7"
+url,hxxp://13.140.40[.]208:5000,"team3 C2, written to 0x1a9700e5...",2026-09-18T07:04:22Z,"block 94006686, tx 0xa561136a352eabd1a9bacce552bb588b4ba081a8a05656898e133773a29b85da"
+url,hxxp://13.140.40[.]208:5000,"team3 C2, written to 0x1a9700e5...",2026-09-18T07:08:13Z,"block 94006840, tx 0xbdf7382fc9ca5498030349817bdf860530423115b1689fc519d202c9ebbb15d6"
+url,hxxp://13.140.40[.]214:5000,"team3 C2, written to 0x1a9700e5...",2026-09-19T15:28:27Z,"block 94084446, tx 0xe14bdf4a7694b3a472725a4b52c5e2e871089581999f91b2c9f59608c9748678"
+url,hxxp://80.190.73[.]17:5000,"team3 C2, written to 0x1a9700e5...",2026-09-28T09:28:47Z,"block 94588391, tx 0x28937e0ce7d6e649ef2d9b3f7529b49701482ac1812ec5b8fa06bebdd3125202"
+url,hxxp://82.158.192[.]152:5000,"team9 C2, written to 0x05a071fc...",2026-09-17T13:38:01Z,"block 93964832, tx 0x7888937b2978813435545bbbb0492cc497afbd1c7fab6cbb004bc1711ea3c484"
+url,hxxp://13.140.43[.]225:5000,"team9 C2, written to 0x05a071fc...",2026-11-03T19:08:34Z,"block 96684972, tx 0x55a5dad570feed0fffeca204d31cb972b73ef31717ee21385c42c7a78ee97316"
+url,hxxp://165.140.86[.]57:5000,"team10 C2, written to 0xf4da4843...",2026-09-17T13:38:19Z,"block 93964844, tx 0x9d656dc29f8f815b1586eaef58fdc6ec6a82b8eac4193e7ce035d5714b4d9781"
+url,hxxp://147.93.2[.]250:5000,"team10 C2, written to 0xf4da4843...",2026-09-23T15:08:37Z,"block 94314002, tx 0x5ddc03f939f059b2b5faa94202af80c7ccf75160a931cd55c5783cdadb1aa6e3"
+url,hxxp://66.235.168[.]152:7200,"collector C2, written to 0xb5a3db64...",2026-09-25T10:00:27Z,"block 94416858, tx 0xc3f0b4899fa925f1273db2b30a6664e742cf995f44f98c0997a5462c2c97aaeb"
+url,hxxp://150.241.203[.]68:7200,"collector C2, written to 0xb5a3db64...",2026-09-25T11:17:23Z,"block 94419935, tx 0x2d6c2c920aff937332e49e0d510193710d4730d0e3f30cc5e17689cf495a0371"
+url,hxxp://66.235.168[.]152:7200,"collector C2, written to 0xb5a3db64...",2026-09-30T10:02:24Z,"block 94704936, tx 0xcb03bafc7f89c28409d33282d5eda728f766b2a6ca74edfc50bbae7b509e9ee8"
+url,hxxp://150.241.203[.]68:7200,"collector C2, written to 0xb5a3db64...",2026-10-03T02:29:44Z,"block 94859629, tx 0x1194fd0270da025e8a82fe5eaccfa6ffcc7f0d8169b7c758f805c28d5cfd4af1"
+url,hxxp://80.190.73[.]17:5056/download-app,RAT download server (team3),2026-10-21T18:04:40Z,"also /download-win-key, /download-mac-key, /download-linux-key, /download-nsm, /download-collector, /download-abe-payload"
+url,hxxp://80.190.73[.]17:5000/api/mmc/report,wallet passwords posted by patched extensions,2026-10-21T18:05:03Z,"JSON {t,p,uid,host,bt,browser,extID,profile}"
+url,hxxp://80.190.73[.]17:5000/session/b5b0cb4cae71351b,"RAT delivery (JSON, payload in the sessions field)",2026-10-21T18:04:22Z,
+ip_port,31.220.98[.]95:3011,bulk upload server in RAT 1.5.5,2026-10-21T18:04:40Z,
+ip_port,13.140.228[.]125:5056,default server in the three key agents,2026-10-21T18:04:46Z,team1 panel 2026-10-20 to 2026-11-06
+url,hxxps://kkhf7a.s[.]gy/b5b0cb4cae71351b,stage 2 fallback when no Polygon RPC answers,2026-10-21T18:04:22Z,Switchy short link
+domain,summer-bitter-slug.matic.quiknode[.]pro,"operator's paid Polygon RPC endpoint, first in the resolver list",2026-10-21T18:04:22Z,"token in the path, not reproduced"
+string,0Sq7K3M7XX6H6L5okChXUbPr-iTQAZdg38ptPFtHJ3I,PrintHost.exe default X-Collector-Token,,
+string,Local\PrintSpoolHost_Running,PrintHost.exe mutex,,
+string,PrintSpoolHost/1.0,PrintHost.exe WinHTTP User-Agent,,
+file_path,Service Worker\ScriptCache\*_0.mmc.bak,backup the wallet module leaves next to a patched cache entry,,
+file_path,<profile>\Current Session.mmc_bak,backup of the session files before the browser is killed and relaunched,,"also Current Tabs, Last Session, Last Tabs and the Sessions folder, each with .mmc_bak"
+file_path,~/.vs_cache/mmc.log,wallet module log,,also ~/.vs_cache/vs.sid (lock) and vs.idx (flag)
+file_path,/tmp/mmc-cdp-chrome-<ms>,macOS headless browser profile used to bypass TCC,,Brave: /tmp/mmc-cdp-brave-<ms>; ports 19221 and 19222

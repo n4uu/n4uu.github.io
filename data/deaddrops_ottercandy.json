@@ -1,0 +1,512 @@
+{
+  "name": "ottercandy",
+  "generated": "2026-12-04T23:21:58.000769363Z",
+  "nullreceiver": null,
+  "bsc_indexes": null,
+  "tron_indexes": null,
+  "bsc_writers": null,
+  "polygon_resolvers": [
+    {
+      "address": "0x4917f0f44be927e6e8b5e4c904a9dd98bfae8b76",
+      "label": "team1",
+      "owner": "0x8c6dbd55ea75d9b3d2fac545ad9ab6b75f90bca6",
+      "created": "2026-09-17T13:35:09Z",
+      "sets": [
+        {
+          "time": "2026-09-17T13:37:07Z",
+          "block": 93964796,
+          "key": "b9f494d3657202f17485afe7292e2aa",
+          "url": "http://13.140.43.225:5000",
+          "tx": "0x34a499f0ca8eae2714b0436e855c5a1bb58f85cd307fc271c987b7a8f96e8206"
+        },
+        {
+          "time": "2026-09-17T13:37:15Z",
+          "block": 93964801,
+          "key": "team1",
+          "url": "http://13.140.43.225:5000",
+          "tx": "0xf7c548d40907d87b48e47cb25b4130744ae9afe53074c98f30aff991890f639d"
+        },
+        {
+          "time": "2026-09-18T07:02:04Z",
+          "block": 94006594,
+          "key": "b9f494d3657202f17485afe7292e2aa",
+          "url": "http://13.140.43.225:5000",
+          "tx": "0xe26015ef1b748989065e7c7a3b81a41a0c37079fb8ee80df5db782979331def7"
+        },
+        {
+          "time": "2026-10-20T01:37:17Z",
+          "block": 95836589,
+          "key": "b9f494d3657202f17485afe7292e2aa",
+          "url": "http://13.140.228.125:5000",
+          "tx": "0xe65723110d25a0b93723136dee13c47bb97efccdd03539c88d2395bbac825fb8"
+        },
+        {
+          "time": "2026-10-20T01:37:24Z",
+          "block": 95836594,
+          "key": "team1",
+          "url": "http://13.140.228.125:5000",
+          "tx": "0xd644edc061a6b890277bae61bf2903c8baaa8531f4b590e4f37246dffc5d9d04"
+        },
+        {
+          "time": "2026-11-06T23:54:13Z",
+          "block": 96869198,
+          "key": "b9f494d3657202f17485afe7292e2aa",
+          "url": "http://13.140.43.237:5000",
+          "tx": "0xe349f158e7c1481a2c3832e8ef69d5d8e85adf7220b11faa1fc38766e682935a"
+        },
+        {
+          "time": "2026-11-06T23:54:22Z",
+          "block": 96869204,
+          "key": "team1",
+          "url": "http://13.140.43.237:5000",
+          "tx": "0xe17cd9a27e6d220b4700c75ee4b029563158a8578a84e884f2d3f76420320776"
+        }
+      ],
+      "keys": [
+        {
+          "key": "b9f494d3657202f17485afe7292e2aa",
+          "url": "http://13.140.43.237:5000",
+          "since": "2026-11-06T23:54:13Z",
+          "changes": 2,
+          "live": "http://13.140.43.237:5000"
+        },
+        {
+          "key": "team1",
+          "url": "http://13.140.43.237:5000",
+          "since": "2026-11-06T23:54:22Z",
+          "changes": 2,
+          "live": "http://13.140.43.237:5000"
+        }
+      ],
+      "hosts": [
+        "13.140.43.225:5000",
+        "13.140.228.125:5000",
+        "13.140.43.237:5000"
+      ],
+      "last_update": "2026-11-06T23:54:22Z"
+    },
+    {
+      "address": "0x5c00998365a57cd53ab5ea2963689a158dff6301",
+      "label": "team2",
+      "owner": "0xa3c1564770bb3951e7acdb95cdd9c3be3e30a5e7",
+      "created": "2026-09-17T13:35:19Z",
+      "sets": [
+        {
+          "time": "2026-09-17T13:37:25Z",
+          "block": 93964808,
+          "key": "05052f0c4d6b1c798f3256b331692e6",
+          "url": "http://45.59.163.43:5000",
+          "tx": "0x41581371ac0eee8d4e6c41f09304d566a259e24605efa19c0728c7e55c25480f"
+        },
+        {
+          "time": "2026-09-17T13:37:33Z",
+          "block": 93964813,
+          "key": "team2",
+          "url": "http://45.59.163.43:5000",
+          "tx": "0x24fb39c8cbe48f989359ea7a0d7fbc8b3c5bace3d1ffbac60cdb82e81ec34022"
+        },
+        {
+          "time": "2026-09-18T07:03:24Z",
+          "block": 94006647,
+          "key": "05052f0c4d6b1c798f3256b331692e6",
+          "url": "http://13.140.40.133:5000",
+          "tx": "0x66f61bbd9ef30ea64f04230ef0e743c16c3e0aca8032e06b60b0dcfa1326be47"
+        },
+        {
+          "time": "2026-09-18T07:03:31Z",
+          "block": 94006652,
+          "key": "team2",
+          "url": "http://13.140.40.133:5000",
+          "tx": "0xadf399707a0b394806d8565624206cb26482ce38e0b4c7b8e985415bda3bc56f"
+        },
+        {
+          "time": "2026-09-18T07:07:55Z",
+          "block": 94006828,
+          "key": "05052f0c4d6b1c798f3256b331692e6",
+          "url": "http://13.140.40.133:5000",
+          "tx": "0x6f65666ba4bbd4edec9535b0b4075e64eb4f040f5088921fee222f56e5bc84e5"
+        },
+        {
+          "time": "2026-09-18T07:08:03Z",
+          "block": 94006833,
+          "key": "team2",
+          "url": "http://13.140.40.133:5000",
+          "tx": "0xed95a7b7953aa37dd01cea33814390e289a1f05b06e3c45624610594a701818c"
+        },
+        {
+          "time": "2026-11-06T23:53:46Z",
+          "block": 96869180,
+          "key": "05052f0c4d6b1c798f3256b331692e6",
+          "url": "http://13.140.43.237:5000",
+          "tx": "0x2406c9d4bf5a73b21e17eea32eb0666c9d03beb48a73de5f3359d9ea7d7db2f8"
+        },
+        {
+          "time": "2026-11-06T23:53:51Z",
+          "block": 96869183,
+          "key": "team2",
+          "url": "http://13.140.43.237:5000",
+          "tx": "0xd889f69732d11197876c8caf36625bdf2d74e53f7165aa75d6719a6a3d27abc7"
+        },
+        {
+          "time": "2026-11-06T23:54:42Z",
+          "block": 96869217,
+          "key": "05052f0c4d6b1c798f3256b331692e6",
+          "url": "http://13.140.40.133:5000",
+          "tx": "0xf14a2f1a0b4de36e949ce0397ae3ed66588081a1dc7a64797fc81e578a24301c"
+        },
+        {
+          "time": "2026-11-06T23:54:52Z",
+          "block": 96869224,
+          "key": "team2",
+          "url": "http://13.140.40.133:5000",
+          "tx": "0x2dbb79455934283eb8659282f753c9e12f3f4ec6b0cc43ac057f79f05181fd35"
+        }
+      ],
+      "keys": [
+        {
+          "key": "05052f0c4d6b1c798f3256b331692e6",
+          "url": "http://13.140.40.133:5000",
+          "since": "2026-11-06T23:54:42Z",
+          "changes": 3,
+          "live": "http://13.140.40.133:5000"
+        },
+        {
+          "key": "team2",
+          "url": "http://13.140.40.133:5000",
+          "since": "2026-11-06T23:54:52Z",
+          "changes": 3,
+          "live": "http://13.140.40.133:5000"
+        }
+      ],
+      "hosts": [
+        "45.59.163.43:5000",
+        "13.140.40.133:5000",
+        "13.140.43.237:5000"
+      ],
+      "last_update": "2026-11-06T23:54:52Z"
+    },
+    {
+      "address": "0x1a9700e5d74f64429594df53efcb6bc8c3936cb5",
+      "label": "team3",
+      "owner": "0xe9b2bb01cbde3b8447c57ad4e81627927c16732a",
+      "created": "2026-09-17T13:35:28Z",
+      "sets": [
+        {
+          "time": "2026-09-17T13:37:43Z",
+          "block": 93964820,
+          "key": "61d64ce104c85a222cf9006b3087965",
+          "url": "http://66.235.168.14:5000",
+          "tx": "0x4f52ccfbd2a4dfd316190b8388891da78fa593483ee8f7a7609b9b2e641b8db7"
+        },
+        {
+          "time": "2026-09-17T13:37:52Z",
+          "block": 93964826,
+          "key": "team3",
+          "url": "http://66.235.168.14:5000",
+          "tx": "0x6b231e308da3caae9248e2b3455f70aad9f72a531e7766722aee391c0b0f6ec0"
+        },
+        {
+          "time": "2026-09-18T07:04:22Z",
+          "block": 94006686,
+          "key": "61d64ce104c85a222cf9006b3087965",
+          "url": "http://13.140.40.208:5000",
+          "tx": "0xa561136a352eabd1a9bacce552bb588b4ba081a8a05656898e133773a29b85da"
+        },
+        {
+          "time": "2026-09-18T07:04:30Z",
+          "block": 94006691,
+          "key": "team3",
+          "url": "http://13.140.40.208:5000",
+          "tx": "0xf9dbf1ff1657558acb219d02fefd56381779f84abaecec8c8f4814d24cf6db55"
+        },
+        {
+          "time": "2026-09-18T07:08:13Z",
+          "block": 94006840,
+          "key": "61d64ce104c85a222cf9006b3087965",
+          "url": "http://13.140.40.208:5000",
+          "tx": "0xbdf7382fc9ca5498030349817bdf860530423115b1689fc519d202c9ebbb15d6"
+        },
+        {
+          "time": "2026-09-18T07:08:21Z",
+          "block": 94006845,
+          "key": "team3",
+          "url": "http://13.140.40.208:5000",
+          "tx": "0x7ed08a9e32f4989a2015055aee953e24fc9e3934b38172ec52e44659268df2ca"
+        },
+        {
+          "time": "2026-09-19T15:28:27Z",
+          "block": 94084446,
+          "key": "61d64ce104c85a222cf9006b3087965",
+          "url": "http://13.140.40.214:5000",
+          "tx": "0xe14bdf4a7694b3a472725a4b52c5e2e871089581999f91b2c9f59608c9748678"
+        },
+        {
+          "time": "2026-09-19T15:28:38Z",
+          "block": 94084453,
+          "key": "team3",
+          "url": "http://13.140.40.214:5000",
+          "tx": "0xdfb9112ec6f5aa463dd6b7eefec6c1b2d8488497f79d6d2ed55fad7e23d9d92a"
+        },
+        {
+          "time": "2026-09-28T09:28:47Z",
+          "block": 94588391,
+          "key": "61d64ce104c85a222cf9006b3087965",
+          "url": "http://80.190.73.17:5000",
+          "tx": "0x28937e0ce7d6e649ef2d9b3f7529b49701482ac1812ec5b8fa06bebdd3125202"
+        },
+        {
+          "time": "2026-09-28T09:28:54Z",
+          "block": 94588396,
+          "key": "team3",
+          "url": "http://80.190.73.17:5000",
+          "tx": "0x217b2688395d718da567b1a43ac3171788c0658b0681218b3376f4d2ab32877e"
+        }
+      ],
+      "keys": [
+        {
+          "key": "61d64ce104c85a222cf9006b3087965",
+          "url": "http://80.190.73.17:5000",
+          "since": "2026-09-28T09:28:47Z",
+          "changes": 3,
+          "live": "http://80.190.73.17:5000"
+        },
+        {
+          "key": "team3",
+          "url": "http://80.190.73.17:5000",
+          "since": "2026-09-28T09:28:54Z",
+          "changes": 3,
+          "live": "http://80.190.73.17:5000"
+        }
+      ],
+      "hosts": [
+        "66.235.168.14:5000",
+        "13.140.40.208:5000",
+        "13.140.40.214:5000",
+        "80.190.73.17:5000"
+      ],
+      "last_update": "2026-09-28T09:28:54Z"
+    },
+    {
+      "address": "0x05a071fcccb797cff4eedce28d0ae9c01444dc1a",
+      "label": "team9",
+      "owner": "0x3f2e269d81d34b6bde3962db61806dc003129cbc",
+      "created": "2026-09-17T13:35:37Z",
+      "sets": [
+        {
+          "time": "2026-09-17T13:38:01Z",
+          "block": 93964832,
+          "key": "883d2e9b94c10faf42a505c6c279d6d",
+          "url": "http://82.158.192.152:5000",
+          "tx": "0x7888937b2978813435545bbbb0492cc497afbd1c7fab6cbb004bc1711ea3c484"
+        },
+        {
+          "time": "2026-09-17T13:38:10Z",
+          "block": 93964838,
+          "key": "team9",
+          "url": "http://82.158.192.152:5000",
+          "tx": "0x165f17a138bea6974dcc9ad9dedeb80bbdf4d204b5401a033cb293b786d5c42b"
+        },
+        {
+          "time": "2026-11-03T19:08:34Z",
+          "block": 96684972,
+          "key": "883d2e9b94c10faf42a505c6c279d6d",
+          "url": "http://13.140.43.225:5000",
+          "tx": "0x55a5dad570feed0fffeca204d31cb972b73ef31717ee21385c42c7a78ee97316"
+        },
+        {
+          "time": "2026-11-03T19:08:43Z",
+          "block": 96684978,
+          "key": "team9",
+          "url": "http://13.140.43.225:5000",
+          "tx": "0x7ab2309ce3ea92a6d46696fda8d30f9897ad2517cd0cb091851291f02f93e29d"
+        }
+      ],
+      "keys": [
+        {
+          "key": "883d2e9b94c10faf42a505c6c279d6d",
+          "url": "http://13.140.43.225:5000",
+          "since": "2026-11-03T19:08:34Z",
+          "changes": 1,
+          "live": "http://13.140.43.225:5000"
+        },
+        {
+          "key": "team9",
+          "url": "http://13.140.43.225:5000",
+          "since": "2026-11-03T19:08:43Z",
+          "changes": 1,
+          "live": "http://13.140.43.225:5000"
+        }
+      ],
+      "hosts": [
+        "82.158.192.152:5000",
+        "13.140.43.225:5000"
+      ],
+      "last_update": "2026-11-03T19:08:43Z"
+    },
+    {
+      "address": "0xf4da4843ded8e82f3e7bd25290f4445000a4c4dd",
+      "label": "team10",
+      "owner": "0x85b3b994e937927aff8f423e3b9c99ddac451547",
+      "created": "2026-09-17T13:35:46Z",
+      "sets": [
+        {
+          "time": "2026-09-17T13:38:19Z",
+          "block": 93964844,
+          "key": "239b398e46344a434af8b4d6387c2cb",
+          "url": "http://165.140.86.57:5000",
+          "tx": "0x9d656dc29f8f815b1586eaef58fdc6ec6a82b8eac4193e7ce035d5714b4d9781"
+        },
+        {
+          "time": "2026-09-17T13:38:28Z",
+          "block": 93964850,
+          "key": "team10",
+          "url": "http://165.140.86.57:5000",
+          "tx": "0xe54f06ac947a8396e362484ba1d62fe37add264ce248eef19c772bc14577cb31"
+        },
+        {
+          "time": "2026-09-23T15:08:37Z",
+          "block": 94314002,
+          "key": "239b398e46344a434af8b4d6387c2cb",
+          "url": "http://147.93.2.250:5000",
+          "tx": "0x5ddc03f939f059b2b5faa94202af80c7ccf75160a931cd55c5783cdadb1aa6e3"
+        },
+        {
+          "time": "2026-09-23T15:08:46Z",
+          "block": 94314008,
+          "key": "team10",
+          "url": "http://147.93.2.250:5000",
+          "tx": "0x00ca89f9727b91a0250a3bbd4c49831e173fdf55544f9276d654a44ee96de399"
+        }
+      ],
+      "keys": [
+        {
+          "key": "239b398e46344a434af8b4d6387c2cb",
+          "url": "http://147.93.2.250:5000",
+          "since": "2026-09-23T15:08:37Z",
+          "changes": 1,
+          "live": "http://147.93.2.250:5000"
+        },
+        {
+          "key": "team10",
+          "url": "http://147.93.2.250:5000",
+          "since": "2026-09-23T15:08:46Z",
+          "changes": 1,
+          "live": "http://147.93.2.250:5000"
+        }
+      ],
+      "hosts": [
+        "165.140.86.57:5000",
+        "147.93.2.250:5000"
+      ],
+      "last_update": "2026-09-23T15:08:46Z"
+    },
+    {
+      "address": "0xb5a3db644aad5124b17bf96c3782d5d7623b89fd",
+      "label": "collector",
+      "owner": "0xb8c9ea1136c4ddc8bd96b1f6674c1469546e27dd",
+      "created": "2026-09-25T10:00:17Z",
+      "sets": [
+        {
+          "time": "2026-09-25T10:00:27Z",
+          "block": 94416858,
+          "key": "49108f562928ec1785ea3a66c01ffa5",
+          "url": "http://66.235.168.152:7200",
+          "tx": "0xc3f0b4899fa925f1273db2b30a6664e742cf995f44f98c0997a5462c2c97aaeb"
+        },
+        {
+          "time": "2026-09-25T10:00:35Z",
+          "block": 94416863,
+          "key": "collector",
+          "url": "http://66.235.168.152:7200",
+          "tx": "0x726b0d9918d376ed23ee2ef220d95ac79afd4e1836a9619f9277b23db477b0ee"
+        },
+        {
+          "time": "2026-09-25T11:17:23Z",
+          "block": 94419935,
+          "key": "49108f562928ec1785ea3a66c01ffa5",
+          "url": "http://150.241.203.68:7200",
+          "tx": "0x2d6c2c920aff937332e49e0d510193710d4730d0e3f30cc5e17689cf495a0371"
+        },
+        {
+          "time": "2026-09-25T11:17:30Z",
+          "block": 94419940,
+          "key": "collector",
+          "url": "http://150.241.203.68:7200",
+          "tx": "0x720c522c17526e338deed55f5c9a80debc2725ac5de9e7ec8fbb9b03d3241913"
+        },
+        {
+          "time": "2026-09-30T10:02:24Z",
+          "block": 94704936,
+          "key": "49108f562928ec1785ea3a66c01ffa5",
+          "url": "http://66.235.168.152:7200",
+          "tx": "0xcb03bafc7f89c28409d33282d5eda728f766b2a6ca74edfc50bbae7b509e9ee8"
+        },
+        {
+          "time": "2026-09-30T10:02:32Z",
+          "block": 94704941,
+          "key": "collector",
+          "url": "http://66.235.168.152:7200",
+          "tx": "0x545bca67c7dfb190c0cb6e0cfd12fa5f08747c4d0cf5eee7e436e68dd962b8aa"
+        },
+        {
+          "time": "2026-10-03T02:29:44Z",
+          "block": 94859629,
+          "key": "49108f562928ec1785ea3a66c01ffa5",
+          "url": "http://150.241.203.68:7200",
+          "tx": "0x1194fd0270da025e8a82fe5eaccfa6ffcc7f0d8169b7c758f805c28d5cfd4af1"
+        },
+        {
+          "time": "2026-10-03T02:29:53Z",
+          "block": 94859635,
+          "key": "collector",
+          "url": "http://150.241.203.68:7200",
+          "tx": "0x908f3719eccf6d8498a6c962e0225da7c6718400dacbfa53aaadac5f2ecc36a7"
+        }
+      ],
+      "keys": [
+        {
+          "key": "49108f562928ec1785ea3a66c01ffa5",
+          "url": "http://150.241.203.68:7200",
+          "since": "2026-10-03T02:29:44Z",
+          "changes": 3,
+          "live": "http://150.241.203.68:7200"
+        },
+        {
+          "key": "collector",
+          "url": "http://150.241.203.68:7200",
+          "since": "2026-10-03T02:29:53Z",
+          "changes": 3,
+          "live": "http://150.241.203.68:7200"
+        }
+      ],
+      "hosts": [
+        "66.235.168.152:7200",
+        "150.241.203.68:7200"
+      ],
+      "last_update": "2026-10-03T02:29:53Z"
+    }
+  ],
+  "polygon_wallets": [
+    {
+      "address": "0x62306bbaac0508d3be1647adeadc74ca43cacb41",
+      "label": "paid the five team deployers 0.9 POL each on 17 September 2026",
+      "nonce": 30,
+      "known_nonce": 30,
+      "new": 0
+    },
+    {
+      "address": "0x3f2e269d81d34b6bde3962db61806dc003129cbc",
+      "label": "team9 deployer, also paid the collector deployer",
+      "nonce": 7,
+      "known_nonce": 7,
+      "new": 0
+    },
+    {
+      "address": "0xb8c9ea1136c4ddc8bd96b1f6674c1469546e27dd",
+      "label": "collector deployer and owner",
+      "nonce": 9,
+      "known_nonce": 9,
+      "new": 0
+    }
+  ]
+}

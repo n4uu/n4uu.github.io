@@ -1,0 +1,30 @@
+{{- /* Renders data/deaddrops_ottercandy.json, written by `prowl deaddrop -config ottercandy` at build time. */ -}}
+{{- $defang := `\.(\d+)(:\d+)?(/|$)` -}}
+{{- with site.Data.deaddrops_ottercandy -}}
+<p class="meta">Read from Polygon on {{ (time .generated).Format "2 January 2006 at 15:04 UTC" }}.</p>
+{{- range .polygon_resolvers }}
+<h3><code>{{ .address }}</code>: {{ .label }}</h3>
+<p>{{ with .created }}Created {{ (time .).Format "2 January 2006 15:04 UTC" }}{{ end }}{{ with .owner }}, owner <code>{{ . }}</code>{{ end }}. {{ len .sets }} writes{{ with .last_update }}, the last on {{ (time .).Format "2 January 2006 15:04 UTC" }}{{ end }}.{{ with .error }} Could not be fully read on this build: {{ . }}.{{ end }}</p>
+{{- if .keys }}
+<table>
+<thead><tr><th>Key</th><th>Resolves to</th><th>Since (UTC)</th><th>Changes</th></tr></thead>
+<tbody>
+{{- range .keys }}
+<tr><td><code>{{ .key }}</code></td><td><code>{{ replaceRE $defang "[.]$1$2$3" (replaceRE "^http" "hxxp" .url) }}</code>{{ if and .live (ne .live .url) }} (get() returns <code>{{ replaceRE $defang "[.]$1$2$3" (replaceRE "^http" "hxxp" .live) }}</code>){{ end }}</td><td>{{ (time .since).Format "2006-01-02 15:04" }}</td><td>{{ .changes }}</td></tr>
+{{- end }}
+</tbody>
+</table>
+{{- end }}
+{{- end }}
+<h3 id="polygon-wallets">Operator wallets</h3>
+<table>
+<thead><tr><th>Wallet</th><th>Role</th><th>Nonce</th><th>New since the post</th></tr></thead>
+<tbody>
+{{- range .polygon_wallets }}
+<tr><td><code>{{ .address }}</code></td><td>{{ .label }}</td><td>{{ with .error }}error{{ else }}{{ .nonce }}{{ end }}</td><td>{{ if gt .new 0 }}<strong>{{ .new }}</strong>{{ else }}{{ .new }}{{ end }}</td></tr>
+{{- end }}
+</tbody>
+</table>
+{{- else -}}
+<p>No resolver data in this build.</p>
+{{- end -}}
