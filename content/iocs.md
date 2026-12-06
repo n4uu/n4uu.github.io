@@ -24,6 +24,8 @@ The rest, every contract write with its block and transaction included, is in th
 | `0x596dcc9fda875309ff85eba09cf5a97d8c7691bb` | Ethereum index for BSC stages | [live page](/deaddrops/) |
 | `0xf97062cb1b6ffa18b88e9faea373ed288a87ecd0` | pays gas for the NullReceiver wallets | [live page](/deaddrops/) |
 | `95.135.181[.]84` | current NullReceiver C2 | ThreatFox |
+| `198.105.127[.]210:443`, `:80` | loader C2 for numeric campaign tags, May to June 2026 (socket.io, uploads) | ThreatFox |
+| `23.27.202[.]27:443`, `:27017` | loader C2 for the remaining campaign tags, May to June 2026 | ThreatFox |
 
 Everything else, including every build hash with its publish time, is in the [CSV](/iocs/polinrider-tron-to-nullreceiver.csv).
 
