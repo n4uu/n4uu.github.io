@@ -6,6 +6,15 @@ build:
 
 Everything here was reported to [abuse.ch](https://abuse.ch/) (ThreatFox, URLhaus, MalwareBazaar) under this handle. Values are defanged; each post links a CSV.
 
+## OtterCandy ClickFix route and the December wallet module (2026-12)
+
+| Indicator | Role | Platform |
+| --- | --- | --- |
+| `hxxps://updpkg[.]net/w/f4683ebb`, `hxxps://dist-cdn[.]net/w/f4683ebb` and the `/f4683ebb`, `/p/f4683ebb` paths | campaign `f4683ebb` staging | ThreatFox |
+| `hxxps://kkhf7a.s[.]gy/172c692dd8ca26cc` | team1 loader fallback | ThreatFox |
+
+The hashes, the wallet module's server paths and the 63 domains the ErrTraffic panel contract has held since June are in the [CSV](/iocs/ottercandy-wallet-module-swaps-recipients.csv).
+
 ## OtterCandy fake-interview chain and its Polygon resolvers (2026-09 to 2026-12)
 
 | Indicator | Role | Platform |
@@ -23,7 +32,7 @@ The rest, every contract write with its block and transaction included, is in th
 | --- | --- | --- |
 | `0x596dcc9fda875309ff85eba09cf5a97d8c7691bb` | Ethereum index for BSC stages | [live page](/deaddrops/) |
 | `0xf97062cb1b6ffa18b88e9faea373ed288a87ecd0` | pays gas for the NullReceiver wallets | [live page](/deaddrops/) |
-| `95.135.181[.]84` | current NullReceiver C2 | ThreatFox |
+| `95.135.181[.]84` | NullReceiver C2 from 12 November to 9 December; `95.135.181[.]103` since 10 December (on ThreatFox from another reporter) | ThreatFox |
 | `198.105.127[.]210:443`, `:80` | loader C2 for numeric campaign tags, May to June 2026 (socket.io, uploads) | ThreatFox |
 | `23.27.202[.]27:443`, `:27017` | loader C2 for the remaining campaign tags, May to June 2026 | ThreatFox |
 

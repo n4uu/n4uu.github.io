@@ -8,6 +8,8 @@ tldr: "The loader's contract `0x1a9700E5…6CB5` is one of five deployed between
 iocs: "/iocs/ottercandy-polygon-address-book.csv"
 ---
 
+> **Correction, 17 December 2026.** The five team contracts, the wallet that paid for them, their labels, their C2 history up to 20 October and the sixth contract read by the collector were published on 29 October by [Newton Paul, "DPRK's Contagious Interview Meets ErrTraffic"](https://newtonpaul.com/blog/dprk-contagious-interview-polygon-loader/), five weeks before this post. I missed it, and the post below wrongly says I couldn't find them published. That part of the work is his. What this post adds on top is listed below, corrected.
+
 On 21 October 2026 someone captured a full fake-interview infection chain, uploaded every stage to MalwareBazaar, reported the servers to ThreatFox, and opened Sigma, YARA and Elastic rules for it the same evening. The loader in that chain doesn't carry its C2. It asks a Polygon contract.
 
 That contract turned out to have five siblings. They were deployed within 37 seconds of each other by wallets one funder paid in the same two minutes, and each one holds the server of a different "team". Because every write to them is a permanent, dated log entry, together they are the C2 history of the whole operation since September, including teams whose loaders I have never seen.
@@ -15,12 +17,13 @@ That contract turned out to have five siblings. They were deployed within 37 sec
 What was already public, and whose it is:
 
 - The chain itself, the samples, the C2 addresses then live and the detection rules are from the analyst who captured it on 21 October: MalwareBazaar and ThreatFox submissions as `popkir`, [elastic/detection-rules#7053](https://github.com/elastic/detection-rules/issues/7053), [SigmaHQ/sigma#6500](https://github.com/SigmaHQ/sigma/pull/6500) and [Neo23x0/signature-base#428](https://github.com/Neo23x0/signature-base/pull/428). The issue names the Polygon contract lookup and the RPC list.
+- [Newton Paul, "DPRK's Contagious Interview Meets ErrTraffic"](https://newtonpaul.com/blog/dprk-contagious-interview-polygon-loader/) (29 October 2026) found the five team contracts, the funding wallet and the collector contract, listed every C2 the contracts had held until 20 October, and tied the loader to ErrTraffic ClickFix overlays on compromised WordPress sites.
 - RST Cloud, [An Undocumented OtterCookie-Lineage Build and Its Invisible C2 Fleet](https://www.rstcloud.com/an-undocumented-ottercookie-lineage-build-and-its-invisible-c2-fleet/) (15 August 2026), took apart an earlier build of the same RAT (version 1.2.2, client 102) from the same `~/.vs_cache` loader chain, with its three-port Express C2 and the fleet behind it. ThreatFox files this family as OtterCandy; RST argues, fairly, that it is a lineage call rather than a clean family.
 
 What this post adds:
 
-- the six resolver contracts, how they were paid for and deployed, and their full write history: 43 writes and 14 C2 addresses, eight of them on no feed I can find;
-- the separate contract the native collector, PrintHost.exe, reads, and the wallet trail that ties it to team9;
+- the write history past Newton Paul's cut-off: team9 moving onto team1's old server on 3 November and the 56-second team2 mix-up on 6 November, and the eight earlier C2 addresses, which weren't on ThreatFox, reported there;
+- the native collector, PrintHost.exe, taken apart;
 - how the wallet module patches five wallet extensions inside Chrome's and Brave's service worker cache, and how it gets around macOS privacy controls by having the browser do the reads and writes;
 - what changed in the RAT between RST's 1.2.2 and the 1.5.5 in this chain;
 - a [live view](/deaddrops/) of all six contracts, read from Polygon every six hours.
@@ -112,7 +115,7 @@ The team panels are all on port 5000. Read top to bottom, three things stand out
 
 **The fleet carries over from August.** team3 started on `66.235.168[.]14`, the panel RST Cloud described in August, and the collector on `66.235.168[.]152` in the same /24. team10's first address, `165.140.86[.]57`, is next to RST's `165.140.86[.]58`.
 
-Six of the fourteen addresses were already on ThreatFox from the 21 and 22 October submissions, and they are exactly the six values the contracts held on those days, so whoever filed them may well have read the contracts too. I haven't found the contracts or their history published. The other eight, the earlier values and the two November ones, are not on ThreatFox or URLhaus; one of them, `66.235.168[.]14`, is in RST's August post. They are reported now.
+Six of the fourteen addresses were already on ThreatFox from the 21 and 22 October submissions, and they are exactly the six values the contracts held on those days, so whoever filed them may well have read the contracts too. Newton Paul had already listed all of them from the contracts on 29 October. The other eight, the earlier values and the two November ones, are not on ThreatFox or URLhaus; one of them, `66.235.168[.]14`, is in RST's August post. They are reported now.
 
 ## The wallet module
 
@@ -184,6 +187,7 @@ Every write with its block and transaction, the deployers, the hex keys and the 
 
 ## Sources
 
+- [Newton Paul, "DPRK's Contagious Interview Meets ErrTraffic"](https://newtonpaul.com/blog/dprk-contagious-interview-polygon-loader/) (29 October 2026)
 - The 21 October captures: MalwareBazaar and ThreatFox (`popkir`), [elastic/detection-rules#7053](https://github.com/elastic/detection-rules/issues/7053), [SigmaHQ/sigma#6500](https://github.com/SigmaHQ/sigma/pull/6500), [Neo23x0/signature-base#428](https://github.com/Neo23x0/signature-base/pull/428)
 - RST Cloud, [An Undocumented OtterCookie-Lineage Build and Its Invisible C2 Fleet](https://www.rstcloud.com/an-undocumented-ottercookie-lineage-build-and-its-invisible-c2-fleet/) (15 August 2026)
 - NTT Security, [OtterCandy, malware used by WaterPlum](https://jp.security.ntt/insights_resources/tech_blog/ottercandy_malware_e/) (15 October 2025)

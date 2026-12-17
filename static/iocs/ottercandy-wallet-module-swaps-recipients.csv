@@ -1,0 +1,105 @@
+type,value,role,first_seen,notes
+sha256,42d73bc734e5a12da221fbcc95e1b0664dea2af8835ad884ccbd7dc7d6db1b35,"mco_104.js, wallet module (client 104), XOR-wrapped",2026-12-04T01:27:31Z,reports to 13.140.43.237:5000
+sha256,b08581f81146a175a3f12177a6555d9a82450e93fe53c07707e51bf9082a0efe,"d.js, dropper with the team1 resolver embedded",2026-12-04T01:26:56Z,"key b9f494d3657202f17485afe7292e2aa, session 172c692dd8ca26cc"
+sha256,7fa1341462b4f9b1094ee2a0b7dff5a9c8e7116f997cc524fa34f118ddce44e1,"w.cmd, Windows bootstrapper, campaign f4683ebb",2026-12-04T01:26:32Z,source tag LK
+sha256,afd281a4e36227f88a21e816f314b0c53147ba32a5c6f73d02a7a90d89caa478,"w.sh, Linux/macOS bootstrapper",2026-12-04T01:26:47Z,
+sha256,d3618577c1bb5d96c1cc47917b0075f9c0e0e2e767e3e794ba3db99d4e8476f3,"ClickFix command, Windows",2026-12-04T01:26:17Z,
+sha256,d90b4e84c8bd2a84de6db4a53551c5dc423d99cfacddfd7f5a98cdbb6029ed81,"ClickFix command, Linux/macOS",2026-12-04T01:26:24Z,
+sha256,cc6c4a9e261ed854d7aec9e9f618b5dcc46a1ad6ee200e3ef08cfe97da32cb7e,"collector.zip, VantageSync 1.0.8",2026-12-04T01:27:13Z,
+sha256,b425a48b1adf6dc764e3196762f65c6b810049897d047cec6e75986b8d019d75,"hbsync.exe, VantageSync 1.0.8",,
+sha256,1c5b565e482ca8a647bf587cd94849a45261887fe96ac6f37b3f4a9ea8625068,"hbcore.dll, VantageSync",,
+sha256,0757fd49eaa09dffcc2ab8fe482414ef2ec5f8fa2e77940a13cfd774532ddce4,"hbscan.dll, VantageSync (HTTP client, X-Collector-Token)",,
+sha256,9ad865ee87c324f62f0ace741788ba5a234957789440f1dfe27f5229249042d7,"lite-speed-cache-cogni.zip, fake LiteSpeed Cache plugin (ErrTraffic overlay)",2026-12-04T01:25:39Z,
+sha256,e8abc3b23c7402ebb3583dbaeab0a787c6d706c5d426c01d0270c1f7aae21ff4,lite-speed-cache-cogni.php,,
+sha256,4e42a0edfa87227a07e1820afa5b8f70a3cc4e5b3f226188e38dc0156f8238b7,upload-lock.php,,
+sha256,2351aa443c0df621634af674ef82fb263e77dc0d859c33c765d00d26a84a345f,self-update.php,,
+sha256,0924838629589d2e0e301effb8cfc93fb50cbca9ef94979d2bc0bc99a8efab0a,"cogni-mu-cleaner.zip, must-use plugin that removes rival injectors",2026-12-04T01:25:30Z,
+sha256,09521a2e59e355104fcdf591d2f1176907525f7ccff1cedf6dab2dd576ced0e9,cogni-mu-cleaner.php,,
+url,hxxps://updpkg[.]net/w/f4683ebb,campaign f4683ebb staging,2026-12-04,
+url,hxxps://dist-cdn[.]net/w/f4683ebb,campaign f4683ebb staging,2026-12-04,
+url,hxxps://updpkg[.]net/f4683ebb,campaign f4683ebb staging,2026-12-04,
+url,hxxps://dist-cdn[.]net/f4683ebb,campaign f4683ebb staging,2026-12-04,
+url,hxxps://updpkg[.]net/p/f4683ebb,campaign f4683ebb staging,2026-12-04,
+url,hxxps://dist-cdn[.]net/p/f4683ebb,campaign f4683ebb staging,2026-12-04,
+url,hxxps://updpkg[.]net/n/win-x64.zip,portable Node.js served by the staging host,2026-12-04,
+url,hxxps://kkhf7a.s[.]gy/172c692dd8ca26cc,loader fallback for session 172c692dd8ca26cc,2026-12-04,
+url,hxxp://13.140.43[.]237:5000/api/mmc/report,"team1 panel, wallet module",2026-12-04,
+url,hxxp://13.140.43[.]237:5000/api/mmc/progress,"team1 panel, wallet module",2026-12-04,
+url,hxxp://13.140.43[.]237:5000/api/mmc/txalert,"team1 panel, wallet module",2026-12-04,
+polygon_contract,0x4917f0f44be927e6e8b5e4c904a9dd98bfae8b76,team1 C2 resolver,2026-09-17T13:35:09Z,key b9f494d3657202f17485afe7292e2aa
+polygon_contract,0xb6bc9e1d0b2fb96ab7c47e04cb0be477410bc1f2,"ErrTraffic overlay panel domain, selector b68d1809",2026-06-05T06:18:13Z,deployed by 0xcaf2c54e400437da717cf215181b170f65187abf at nonce 907
+polygon_contract,0xf70730a4e5b89b6c6e02edaed582badf6465e9d9,"ErrTraffic overlay fallback config (Apps Script, Vercel), selectors 4e58e2f7 badd62db 0d8e6e2c",2026-09-23T20:37:58Z,"deployed by 0x4b3ebea0e6795915da2fdd7f4b144e106b4497d2, placeholders until 2026-09-28"
+polygon_address,0xcaf2c54e400437da717cf215181b170f65187abf,deployer of the panel domain contract,,
+polygon_address,0x4b3ebea0e6795915da2fdd7f4b144e106b4497d2,deployer of the fallback config contract,,
+url,hxxps://claude-flare-verification.vercel[.]app,ErrTraffic fallback (Vercel) since 2026-11-12,2026-11-12T18:54:10Z,script-six-tawny.vercel[.]app from 2026-09-28
+url,hxxps://script.google[.]com/macros/s/AKfycbzs0vQRvI-2Bx4VUUCxUA4k64HdkiHicTmuK3y1MXAl7AgjPIWtRBZqH0v6EzzeuBaH/exec,ErrTraffic fallback (Apps Script),2026-09-28T17:29:45Z,
+string,bdabf2fdf0ae234fd45f3f9343eaac27e6cbd505dedc93360c12a57663a93c7d,x-mmc-token of client 104,,
+string,VantageSync/1.0,collector User-Agent,,
+string,var __TX_SWAP_ACTIVE__=1;,marker of the recipient-swap hook in a patched extension script,,
+file_path,%LOCALAPPDATA%\rt\,"bootstrapper work folder (w.cmd, h.vbs, run.vbs, n\node.exe)",,
+file_path,%LOCALAPPDATA%\WinSvcCache\source,campaign tag file (LK),,
+file_path,wp-content/mu-plugins/0cogni-upload-lock.php,WordPress: blocks plugin installs,,also 0cogni-self-update.php
+wp_option,cogni_captcha_js,WordPress: overlay script stored in the options table,,"also cogni_rival_kill_js, lsc_cogni_uploads_locked"
+domain,xdavnode[.]pro,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-05T06:18:13Z,block 87956872
+domain,ethercdnns[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-09T23:36:27Z,block 88228801
+domain,framework-css-styles-js[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-11T00:09:06Z,block 88287707
+domain,verification-js-cdn[.]boats,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-12T23:57:51Z,block 88402457
+domain,svs-verificationdate[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-15T12:45:10Z,block 88548350
+domain,code-verification-js[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-17T00:25:10Z,block 88633949
+domain,codecerification[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-18T09:01:13Z,block 88712185
+domain,idverification-code[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-20T00:44:01Z,block 88807497
+domain,claudverification-id[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-22T05:21:47Z,block 88933808
+domain,code.verification-claude-cdn[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-23T05:57:43Z,block 88992845
+domain,verificationscodes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-24T23:08:17Z,block 89091668
+domain,idverification-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-29T01:50:46Z,block 89328567
+domain,codeverificatrorcl[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-01T07:34:40Z,block 89457523
+domain,authorization-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-02T09:27:31Z,block 89519637
+domain,authorization-id-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-04T02:01:22Z,block 89616991
+domain,authorization-cdn-press-enter[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-06T23:32:46Z,block 89783847
+domain,authorization-press-enter[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-10T06:16:14Z,block 89972786
+domain,auth-code-check[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-11T00:58:25Z,block 90017673
+domain,auth-code-verif[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-14T11:28:41Z,block 90215684
+domain,auth-id-browser[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-17T13:14:42Z,block 90392723
+domain,authorization-id-browser[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-23T02:10:40Z,block 90711762
+domain,authorization-code-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-25T00:22:51Z,block 90822649
+domain,enter-code-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-28T12:18:01Z,block 91024041
+domain,enter-press-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-31T23:42:47Z,block 91224231
+domain,enter-pverif-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-03T23:33:48Z,block 91396668
+domain,id-verif-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-07T00:55:21Z,block 91572729
+domain,verif-key-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-11T02:01:48Z,block 91805787
+domain,analysis-id-fmd[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-12T01:03:25Z,block 91861052
+domain,analysis-id-lfg[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-16T10:30:19Z,block 92114128
+domain,verico-de-id[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-22T01:43:39Z,block 92438661
+domain,fingerprint-verification[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-24T05:10:16Z,block 92562126
+domain,fingerprint-veri[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-03T10:22:15Z,block 93150601
+domain,aleverifocation[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-14T11:00:04Z,block 93785714
+domain,wmicconfidance[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-19T01:11:24Z,block 94050167
+domain,entry-code-cdn[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-21T01:02:05Z,block 94164968
+domain,idcool[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-24T00:34:32Z,block 94336630
+domain,entry-verifed-cdn[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-27T06:15:11Z,block 94523047
+domain,browscheck[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-30T10:59:41Z,block 94707227
+domain,browseid[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-01T02:27:44Z,block 94744349
+domain,idcheckbrowese[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-04T12:10:28Z,block 94940451
+domain,checkyoubrowse[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-07T09:19:23Z,block 95106385
+domain,brows-check[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T00:33:23Z,block 95258108
+domain,browse-veriid[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-12T13:43:20Z,block 95404873
+domain,browse-codes-enter[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-14T03:34:56Z,block 95495722
+domain,browse-id-enter[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-16T07:16:30Z,block 95619772
+domain,code.nvc-info[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-17T01:58:30Z,block 95664644
+domain,verifing-server[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-18T02:22:35Z,block 95723205
+domain,cloud-browse[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-19T13:14:38Z,block 95806887
+domain,jscdncloude[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-21T00:31:06Z,block 95891532
+domain,id-verfied[.]boats,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-25T01:20:09Z,block 96123892
+domain,codes.caffe-img[.]com,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-27T01:43:57Z,block 96240044
+domain,ncheck-brows[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-29T05:30:02Z,block 96364282
+domain,codes.browse-cdn[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-05T00:26:46Z,block 96755300
+domain,jjjducodes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-09T07:31:55Z,block 97002706
+domain,browse-nnccodes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-10T06:51:00Z,block 97058669
+domain,browse-cloud[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-12T04:45:57Z,block 97168867
+domain,img-codes-cloude[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-19T09:43:26Z,block 97583958
+domain,browse-login[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-25T05:20:55Z,block 97919057
+domain,codes-veri[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-28T02:39:16Z,block 98085385
+domain,browse-gh-codes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-02T00:45:23Z,block 98311226
+domain,cloflare-codes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-08T04:32:34Z,block 98665901
+domain,browse.older-codes1[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-14T00:48:10Z,block 99002515
+domain,browser.older-codes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-14T06:51:52Z,block 99017063
