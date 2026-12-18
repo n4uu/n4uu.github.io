@@ -25,6 +25,21 @@
 {{- end }}
 </tbody>
 </table>
+{{- range .polygon_feeds }}
+{{- $dom := `\.([A-Za-z][A-Za-z0-9-]*)(/|$)` }}
+<h3 id="errtraffic">The ErrTraffic overlay's panel domain</h3>
+<p>The fake captcha that hands out team1's ClickFix command on compromised WordPress sites is a rented kit. It reads its panel's address from <code>{{ .address }}</code>, which belongs to the kit's operator, not to the DPRK one.{{ with .values }} {{ len . }} updates since {{ (time (index . 0).time).Format "2 January 2006" }}.{{ end }}{{ with .current }} The current one is <code>{{ replaceRE $dom "[.]$1$2" (replaceRE "^http" "hxxp" .) }}</code>{{ end }}{{ with .since }}, set {{ (time .).Format "2 January 2006 15:04 UTC" }}{{ end }}.{{ if and .live (ne .live .current) }} The getter returns <code>{{ replaceRE $dom "[.]$1$2" (replaceRE "^http" "hxxp" .live) }}</code>.{{ end }}{{ with .error }} Could not be fully read on this build: {{ . }}.{{ end }}</p>
+{{- with .values }}
+<table>
+<thead><tr><th>Set (UTC)</th><th>Domain</th><th>Transaction</th></tr></thead>
+<tbody>
+{{- range sort (last 10 .) "block" "desc" }}
+<tr><td>{{ (time .time).Format "2006-01-02 15:04" }}</td><td><code>{{ replaceRE $dom "[.]$1$2" (replaceRE "^http" "hxxp" .value) }}</code></td><td><code>{{ substr .tx 0 12 }}…</code></td></tr>
+{{- end }}
+</tbody>
+</table>
+{{- end }}
+{{- end }}
 {{- else -}}
 <p>No resolver data in this build.</p>
 {{- end -}}

@@ -4,9 +4,11 @@ date: 2026-12-17
 draft: false
 slug: "ottercandy-wallet-module-swaps-recipients"
 description: "The December build of the OtterCandy wallet module, served by team1's panel, still takes the wallet password at unlock. It can now also rewrite the recipient of EVM, Solana and TRON transactions inside MetaMask, Rabby, Trust Wallet, Binance Wallet, Phantom and TronLink before the wallet shows them for approval. Plus the collector's new name, and the WordPress plugins and Polygon contract on the ClickFix side."
-tldr: "`mco_104.js`, uploaded on 4 December with a team1 chain, reports to `13.140.43[.]237:5000`, team1's server since 6 November. Next to the password hook it can now inject `txSwapCode()`, which wraps the wallet's `chrome.runtime` message listeners and replaces the destination of native and ERC-20 sends, Solana System transfers and TRON transfers with an operator address, then posts the theft to `/api/mmc/txalert`. In this copy the three addresses are empty, so the swap is off for this victim. Binance Wallet joins the target list and every request now carries an `x-mmc-token`. The collector is now VantageSync 1.0.8. On the WordPress side, the plugins that carry the ClickFix overlay lock plugin installs and remove rival injectors, and the overlay's panel address has moved through 63 domains on one Polygon contract since June."
+tldr: "`mco_104.js`, uploaded on 4 December with a team1 chain, reports to `13.140.43[.]237:5000`, team1's server since 6 November. Next to the password hook it can now inject `txSwapCode()`, which wraps the wallet's `chrome.runtime` message listeners and replaces the destination of native and ERC-20 sends, Solana System transfers and TRON transfers with an operator address, then posts the theft to `/api/mmc/txalert`. In this copy the three addresses are empty, so the swap is off for this victim. Binance Wallet joins the target list and every request now carries an `x-mmc-token`. The collector is now VantageSync 1.0.8. On the WordPress side, the plugins that carry the ClickFix overlay lock plugin installs and remove rival injectors, and the overlay's panel address has moved through 92 hosts in 136 updates on one Polygon contract since June."
 iocs: "/iocs/ottercandy-wallet-module-swaps-recipients.csv"
 ---
+
+> **Updated 18 December 2026.** The first version counted 63 panel domains from daily samples of the contract's state. Its event log has 136 updates and 92 hosts; the daily samples missed every domain that came and went within a day. The numbers below are from the log.
 
 Two weeks ago I went through the OtterCandy wallet module from the 21 October chain, the one that patches wallet extensions inside Chrome's service worker cache so that every unlock posts the password ([post](/2026/ottercandy-polygon-address-book/#the-wallet-module)). On 4 December boredchilada2 uploaded another full chain to MalwareBazaar, this time from the ClickFix route, and its wallet module is a newer build. It does everything the old one did, and it can also change the recipient of a transaction inside the wallet before the user is asked to approve it.
 
@@ -70,7 +72,7 @@ The same upload has the WordPress plugins behind the overlay: a fake LiteSpeed C
 - `self-update.php` adds an admin-ajax action that accepts a new plugin zip signed with an HMAC of the site key and a timestamp, so the operator, who holds an admin login, can push updates without the plugin installer.
 - The overlay's script is stored in the options table (`cogni_captcha_js`, `cogni_rival_kill_js`), not in a file.
 
-The overlay finds its panel through Polygon contract `0xB6bC9e1D0b2fB96Ab7C47E04Cb0BE477410bC1f2` (selector `b68d1809`). Newton Paul listed it. Reading its archive state day by day since its deployment gives the panel's whole history: 63 values between 5 June and 14 December, a new domain every three days on median, mostly `.beer` (25), `.info` (22) and `.codes` (12). Several imitate Cloudflare or Claude (`claudverification-id[.]beer`, `code.verification-claude-cdn[.]beer`, `cloflare-codes[.]beer`), and one value on 9 November has a base64 string appended that decodes to junk. The current one is `browser.older-codes[.]beer`. All 63 are already on ThreatFox under `js.iclickfix`, filed one by one as they rotated. The deployer, `0xcaf2c54e…7abf`, had sent 907 transactions before it created this contract. The second contract, which holds the Apps Script and Vercel fallbacks, was deployed with the kit's placeholders (`your-app.vercel.app`, `YOUR_SCRIPT_ID`) and filled in five days later.
+The overlay finds its panel through Polygon contract `0xB6bC9e1D0b2fB96Ab7C47E04Cb0BE477410bC1f2` (selector `b68d1809`). Newton Paul listed it. Every change emits the old and the new address, so its logs are the panel's whole history: 136 updates between 9 June and 14 December, 92 different hosts. Most of the year the domain moves every few days. In October it moved 75 times, and `brows-check[.]codes` alone was written 25 times. The hosts are mostly `.beer` and `.info`, then `.codes`, and several imitate Cloudflare or Claude (`claudverification-id[.]beer`, `code.verification-claude-cdn[.]beer`, `cloflare-codes[.]beer`). One update set `example.com`, and one on 9 November has a base64 string appended that decodes to junk. The current host is `browser.older-codes[.]beer`. All the real ones are already on ThreatFox under `js.iclickfix`, filed one by one as they rotated. The deployer, `0xcaf2c54e…7abf`, had sent 907 transactions before it created this contract. The second contract, which holds the Apps Script and Vercel fallbacks, was deployed with the kit's placeholders (`your-app.vercel.app`, `YOUR_SCRIPT_ID`) and filled in five days later.
 
 That contract, those plugins and that wallet belong to whoever runs the overlay, which per Newton Paul and SEAL is a rented service. Nothing here shows the DPRK operator controls them. What the operator controls starts with the command the overlay hands out.
 
@@ -99,14 +101,14 @@ On a machine where anyone pasted one of these commands, assume the wallet was pa
 | `hxxps://updpkg[.]net/w/f4683ebb`, `hxxps://dist-cdn[.]net/w/f4683ebb`, `/f4683ebb`, `/p/f4683ebb` | campaign `f4683ebb` staging |
 | `hxxps://kkhf7a.s[.]gy/172c692dd8ca26cc` | loader fallback, session `172c692dd8ca26cc` |
 | `13.140.43[.]237:5000` (`/api/mmc/report`, `/api/mmc/progress`, `/api/mmc/txalert`) | team1 panel, wallet module |
-| `0xB6bC9e1D0b2fB96Ab7C47E04Cb0BE477410bC1f2` (Polygon) | ErrTraffic panel domain contract, 63 domains since June |
+| `0xB6bC9e1D0b2fB96Ab7C47E04Cb0BE477410bC1f2` (Polygon) | ErrTraffic panel domain contract, 92 hosts since June |
 | `0xf70730A4E5b89B6C6E02EdaeD582badf6465e9D9` (Polygon) | ErrTraffic fallback config |
 | `browser.older-codes[.]beer` | ErrTraffic panel on 17 December |
 | `claude-flare-verification.vercel[.]app` | ErrTraffic fallback since 12 November |
 | `42d73bc734e5a12da221fbcc95e1b0664dea2af8835ad884ccbd7dc7d6db1b35` | `mco_104.js` |
 | `b425a48b1adf6dc764e3196762f65c6b810049897d047cec6e75986b8d019d75` | `hbsync.exe`, VantageSync 1.0.8 |
 
-The rest, all hashes and every panel domain with the block it was set in, is in the [CSV](/iocs/ottercandy-wallet-module-swaps-recipients.csv).
+The rest, all hashes and every panel host with the block and transaction that first set it, is in the [CSV](/iocs/ottercandy-wallet-module-swaps-recipients.csv); the [live page](/deaddrops/#errtraffic) follows the contract from here.
 
 ## Sources
 

@@ -40,66 +40,94 @@ file_path,%LOCALAPPDATA%\rt\,"bootstrapper work folder (w.cmd, h.vbs, run.vbs, n
 file_path,%LOCALAPPDATA%\WinSvcCache\source,campaign tag file (LK),,
 file_path,wp-content/mu-plugins/0cogni-upload-lock.php,WordPress: blocks plugin installs,,also 0cogni-self-update.php
 wp_option,cogni_captcha_js,WordPress: overlay script stored in the options table,,"also cogni_rival_kill_js, lsc_cogni_uploads_locked"
-domain,xdavnode[.]pro,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-05T06:18:13Z,block 87956872
-domain,ethercdnns[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-09T23:36:27Z,block 88228801
-domain,framework-css-styles-js[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-11T00:09:06Z,block 88287707
-domain,verification-js-cdn[.]boats,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-12T23:57:51Z,block 88402457
-domain,svs-verificationdate[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-15T12:45:10Z,block 88548350
-domain,code-verification-js[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-17T00:25:10Z,block 88633949
-domain,codecerification[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-18T09:01:13Z,block 88712185
-domain,idverification-code[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-20T00:44:01Z,block 88807497
-domain,claudverification-id[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-22T05:21:47Z,block 88933808
-domain,code.verification-claude-cdn[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-23T05:57:43Z,block 88992845
-domain,verificationscodes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-24T23:08:17Z,block 89091668
-domain,idverification-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-29T01:50:46Z,block 89328567
-domain,codeverificatrorcl[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-01T07:34:40Z,block 89457523
-domain,authorization-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-02T09:27:31Z,block 89519637
-domain,authorization-id-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-04T02:01:22Z,block 89616991
-domain,authorization-cdn-press-enter[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-06T23:32:46Z,block 89783847
-domain,authorization-press-enter[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-10T06:16:14Z,block 89972786
-domain,auth-code-check[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-11T00:58:25Z,block 90017673
-domain,auth-code-verif[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-14T11:28:41Z,block 90215684
-domain,auth-id-browser[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-17T13:14:42Z,block 90392723
-domain,authorization-id-browser[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-23T02:10:40Z,block 90711762
-domain,authorization-code-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-25T00:22:51Z,block 90822649
-domain,enter-code-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-28T12:18:01Z,block 91024041
-domain,enter-press-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-31T23:42:47Z,block 91224231
-domain,enter-pverif-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-03T23:33:48Z,block 91396668
-domain,id-verif-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-07T00:55:21Z,block 91572729
-domain,verif-key-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-11T02:01:48Z,block 91805787
-domain,analysis-id-fmd[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-12T01:03:25Z,block 91861052
-domain,analysis-id-lfg[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-16T10:30:19Z,block 92114128
-domain,verico-de-id[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-22T01:43:39Z,block 92438661
-domain,fingerprint-verification[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-24T05:10:16Z,block 92562126
-domain,fingerprint-veri[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-03T10:22:15Z,block 93150601
-domain,aleverifocation[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-14T11:00:04Z,block 93785714
-domain,wmicconfidance[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-19T01:11:24Z,block 94050167
-domain,entry-code-cdn[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-21T01:02:05Z,block 94164968
-domain,idcool[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-24T00:34:32Z,block 94336630
-domain,entry-verifed-cdn[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-27T06:15:11Z,block 94523047
-domain,browscheck[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-30T10:59:41Z,block 94707227
-domain,browseid[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-01T02:27:44Z,block 94744349
-domain,idcheckbrowese[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-04T12:10:28Z,block 94940451
-domain,checkyoubrowse[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-07T09:19:23Z,block 95106385
-domain,brows-check[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T00:33:23Z,block 95258108
-domain,browse-veriid[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-12T13:43:20Z,block 95404873
-domain,browse-codes-enter[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-14T03:34:56Z,block 95495722
-domain,browse-id-enter[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-16T07:16:30Z,block 95619772
-domain,code.nvc-info[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-17T01:58:30Z,block 95664644
-domain,verifing-server[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-18T02:22:35Z,block 95723205
-domain,cloud-browse[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-19T13:14:38Z,block 95806887
-domain,jscdncloude[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-21T00:31:06Z,block 95891532
-domain,id-verfied[.]boats,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-25T01:20:09Z,block 96123892
-domain,codes.caffe-img[.]com,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-27T01:43:57Z,block 96240044
-domain,ncheck-brows[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-29T05:30:02Z,block 96364282
-domain,codes.browse-cdn[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-05T00:26:46Z,block 96755300
-domain,jjjducodes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-09T07:31:55Z,block 97002706
-domain,browse-nnccodes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-10T06:51:00Z,block 97058669
-domain,browse-cloud[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-12T04:45:57Z,block 97168867
-domain,img-codes-cloude[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-19T09:43:26Z,block 97583958
-domain,browse-login[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-25T05:20:55Z,block 97919057
-domain,codes-veri[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-28T02:39:16Z,block 98085385
-domain,browse-gh-codes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-02T00:45:23Z,block 98311226
-domain,cloflare-codes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-08T04:32:34Z,block 98665901
-domain,browse.older-codes1[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-14T00:48:10Z,block 99002515
-domain,browser.older-codes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-14T06:51:52Z,block 99017063
+domain,xdavnode[.]pro,"ErrTraffic panel, set in contract 0xb6bc9e1d at deployment",2026-06-05T06:18:13Z,block 87956872
+domain,ethercdnns[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-09T23:36:27Z,"block 88228801, tx 0xee624ad01a7eb26dccfd8a2acf58be195f481531439380459c956fe3d563e5d5"
+domain,framework-css-styles-js[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-11T00:09:06Z,"block 88287707, tx 0xdbaaedeef443e001fa227f867a81a161b09a96072ddc7be66b939fc7e0a439c1"
+domain,verification-js-cdn[.]boats,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-12T23:57:51Z,"block 88402457, tx 0xe339bfa821820f5a22a014e22365f4d584668bb89dde4ca2c9f0f1f01748f095"
+domain,svs-verificationdate[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-15T12:45:10Z,"block 88548350, tx 0x42791269e696184e52fe92441c93729dbb7561b4e57415b911aca8753b1d155d"
+domain,verification-code-js[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-17T00:25:10Z,"block 88633949, tx 0x67d0befa14c4af207619fb9b65a28b06d4dfe9555846036272419b16d676a957"
+domain,code-verification-js[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-17T01:47:25Z,"block 88637239, tx 0xad8bc19bd232080703c14a1eb4136c93c77c0e8d37dac37480c9275710f67f03"
+domain,codecerification[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-18T09:01:13Z,"block 88712185, tx 0x45be30ccc0eaa3d9fcef44784f8fad381ba435012abbbaf19765d03e0407197f"
+domain,idverification-code[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-20T00:44:01Z,"block 88807497, tx 0x6de3b10a6e61f7acef7f96095b166dd180b031e357abca1ff547487bec428024"
+domain,claudverification-id[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-22T05:21:47Z,"block 88933808, tx 0xc143bf10a7a9a4e8e5b18c3db26b441dd222f2ab0c988748c7c981b6aa7ba97e"
+domain,code.verification-claude-cdn[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-23T05:57:43Z,"block 88992845, tx 0x25620c245380c0ed6c5c3b3eeb103dc370c7ec0347ece49b668cffcc622d4712"
+domain,verificationscodes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-24T23:08:17Z,"block 89091668, tx 0x8ecf913e9a8fadc0a4b645321dd948b754566c93bb4d97cdd80086695066a21b"
+domain,idverification-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-06-29T01:50:46Z,"block 89328567, tx 0xb5b441f9cef902106b19f11252e1b8385d779f315e0a1ae21f444c64244f5220"
+domain,codeverificatrorcl[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-01T07:34:40Z,"block 89457523, tx 0x96142ff39e3751205c4a67692e1a46c6f9dafebf950dbb9d410b801c04e334f8"
+domain,authorization-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-02T09:13:04Z,"block 89519059, tx 0x8942df03bb4754a5b8eced6b3ac5eeec8947c574aed9dfc4e8fc2ea481747903"
+domain,authorization-code[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-04T02:01:22Z,"block 89616991, tx 0x4e5e20375452d36347c49372094f5763fb7ca3edf49265678096c2b31e3d19ae"
+domain,authorization-id-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-04T12:17:59Z,"block 89641656, tx 0x5dfbf987fd8837233d40e87026a7a0c3cd40c9d37c05b613cdcd47859121fbc2"
+domain,authorization-cdn-press-enter[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-06T23:32:46Z,"block 89783847, tx 0x50e9540f351241e639238cc1bb94090c3fd4947d64799b8faa629102257187ba"
+domain,authorization-press-enter[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-10T06:16:14Z,"block 89972786, tx 0xbcb7470bb7aaa018e201052e1b707da148f8d2cac7d25e67d0f946ed4da3a177"
+domain,auth-code-check[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-11T00:58:25Z,"block 90017673, tx 0x758d382551e9eb5250db5d605e671ceacf94dffaf24f5901a79a8ff86427434a"
+domain,auth-code-verif[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-14T11:28:41Z,"block 90215684, tx 0xd519358d87832fb83a84a594911edbbf79a6d8c964f7bbbae37879f51d6ffa0c"
+domain,auth-id-browser[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-17T13:14:42Z,"block 90392723, tx 0x3ba1ab5a9b5b564b1681261a4450d36bcc728c83bedb57ba0103aeec1c67e9d6"
+domain,authorization-id-browser[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-23T02:10:40Z,"block 90711762, tx 0x6e2c0b7de26f274e340b9477bff8e4b009806b28bf10dcb90b4f0e838838b244"
+domain,authorization-code-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-25T00:22:51Z,"block 90822649, tx 0x95392caa5062232d793405557050dea86943e845973c27b2757a07e7302a8581"
+domain,enter-code-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-28T12:18:01Z,"block 91024041, tx 0x8d2ca73eff48c05b692bc6137804e8eb763c0d6b966099f3940478e2b05042f2"
+domain,enter-press-cdn[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-07-31T23:42:47Z,"block 91224231, tx 0x9d3ff7d66099e48a489d987ef41ba5596440834e9544afbfc33c363f66628b6b"
+domain,enter-pverif-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-03T23:33:48Z,"block 91396668, tx 0xb4982f37f08358cbcc9c9195557053dba5761a05bb62c27021d5a1478d3a81f7"
+domain,id-verif-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-07T00:55:21Z,"block 91572729, tx 0xf711f2106f6985cf5ad5d3420bd8cdd545ef6bcff1f8059d2b8bbee3ac74508c"
+domain,verif-key-code[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-11T02:01:48Z,"block 91805787, tx 0x011176036b72f9d2e98a172fb15c597e2406d9dde9209f157d26eb9889393e8d"
+domain,analysis-id-fmd[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-12T01:03:25Z,"block 91861052, tx 0x578160f26ddb39f15f298ae20e54f7be3db1094cc6322fdb63c984570d18f152"
+domain,analysis-id-lfg[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-16T10:30:19Z,"block 92114128, tx 0xb27653bbeff8e543650868db0fe82bc3992c9d120cde23606debe95c39d85a2f"
+domain,verico-de-id[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-22T01:43:39Z,"block 92438661, tx 0xc2603d812b8d0a78012bf9b4e07ee4ac0eaf86820afb789fc839408e03ea5602"
+domain,fingerprint-verification[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-08-24T05:10:16Z,"block 92562126, tx 0x8fb09ccea24d1a99918827bc3710e51f454c1d501d5c19a114ce5f07eba31fdc"
+domain,fingerprint-veri[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-03T10:22:15Z,"block 93150601, tx 0xd7db978be6c062932e36baa2f05fcb19ac356fcdbfd1b7700ca0b3a7121fa283"
+domain,aleverifocation[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-14T11:00:04Z,"block 93785714, tx 0xf456caefa3d764d297031bbe8e40fe14afee11bc6132a507173c0e3af35b9915"
+domain,wmicconfidance[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-19T01:11:24Z,"block 94050167, tx 0x985c934108c0f52efcf844b419b20b30ff811e25efe340adb9a390bbebc65dd9"
+domain,entry-code-cdn[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-21T01:02:05Z,"block 94164968, tx 0x898fa9a002ce70bea95c96677c37e672da03ddd5348c257de50c2f1596b573f0"
+domain,idcool[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-24T00:34:32Z,"block 94336630, tx 0x4abebb8445d0f91e39aa51ba79f40f774af55b279c850e3cffa4e60022f7f2ba"
+domain,entry-verifed-cdn[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-27T06:15:11Z,"block 94523047, tx 0xc37c2b42bdcdd50cff1e2c549759f3a0e706d8a52c7587f85cbf882ac08abd74"
+domain,browscheck[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-09-30T10:59:41Z,"block 94707227, tx 0x07843f0140adbc2aa4e5a21a536e187d44f31618e416f73ad85c1b144a8da344"
+domain,browseid[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-01T02:27:44Z,"block 94744349, tx 0x8b17a0bc44c8c12f812707c3f6cadef466503b52a1d4158e32bfe6b406033862"
+domain,idcheckbrowese[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-04T12:10:28Z,"block 94940451, tx 0xb25a4ad51355dc6056dcab900ddd7cd4f92fc57e9ca4348258ac18ac3ec2590a"
+domain,checkyoubrowse[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-07T09:19:23Z,"block 95106385, tx 0xedceb86358fd3784f27bcaef7df62fdf691436c8cd0f9f06215b73fa6302efdc"
+domain,brows-check[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T00:33:23Z,"block 95258108, tx 0x8d072396409529cc0d1475a34584419f96651b726a9f9ce78474d1847c88b0c0"
+domain,check-codbrowse[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T05:24:30Z,"block 95269747, tx 0x72b76963eb1772b2413e7cd2f29e5551037534f0d9f01c4ef0fa557b9f6acb80"
+domain,brows-check-ids[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T05:40:37Z,"block 95270392, tx 0x7dc96ed19ecb74e08b9aa10512d96100c12eaa44a4c9dc83a56436142c1674e8"
+domain,3232342342.gov[.]com,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T05:48:37Z,"block 95270712, tx 0x65b9239d385e615e1036872c26166dab54a4b10f86743e8210a2f78ad118facf"
+domain,32323421342.gov[.]com,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T05:49:06Z,"block 95270731, tx 0x823f0e4a2095ff88ed2c4bb65febbb24b72e4df0e316301c4c0d62132b12b9c9"
+domain,penislandrocket.gov[.]com,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T05:49:27Z,"block 95270745, tx 0x5c551b9c2de1874bd551b74f9157d2b0c033c8b49adb299f9776fa3ea4d5a075"
+domain,7wm8zvijixjvah2obebyh[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:06:39Z,"block 95276233, tx 0x2eb1f6ec30a1bcdd88e7c8c092dd1a9ddda5940cc20d9e67e7fed06519ddc64e"
+domain,bm45m70ol5ave2fopggr4q[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:15:27Z,"block 95276585, tx 0x23a77cd752113e81e5570d0f5226a842f0fce989d84e77fb4745a7003463f44b"
+domain,rur3c58hk2l6b4wspfaewp[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:22:51Z,"block 95276881, tx 0x6d050d4f1e56c1d58fffc1213dae67990b15ef1684a402a9a0e71d90bf4e9711"
+domain,2ti34h1lzcapw2f3rt8mfs[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:23:57Z,"block 95276925, tx 0xf3c9c228e0bd3743fbd04c8a575002a977ad91a9683d70ef6d250fe95db7e2f5"
+domain,aoclbl1a7jy7swo9b0kk[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:24:55Z,"block 95276964, tx 0xafb23e58ffb04a875650a10a224d06fa38530bc34ac75ad093700833eb4270a0"
+domain,4dm3itrtps8m2grskrqygf[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:26:00Z,"block 95277007, tx 0x0107bb8fd62153781fd358299c73e38aedc6a105bea0af3bde60aa4e30749a4d"
+domain,3o3irtt8p0eztfqlkeso[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:27:01Z,"block 95277048, tx 0x9147619b8a9f2cdcc4fa4ca131fe1a3eeff701ab15f90728fd896ac30877a4ce"
+domain,jqpss3yzn9n3mqqkukhfs[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:28:06Z,"block 95277091, tx 0x984c20f097a54e1d055af9ad01e3889b3ef0b6a6b036c1b08ece852d486053ad"
+domain,kd06s98zp58kxcst0zywt9[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:29:07Z,"block 95277132, tx 0x1b9b4a136aa2ab5b3110b404be9d82c671329a9c5415061c4a686fc55de51e41"
+domain,njgymyclrf1pntn06lgjm[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:30:09Z,"block 95277173, tx 0xc8bae520b862626cb8880fd0c500958496d0493a5994d41ea9edbe078b805bd2"
+domain,xwezrnmm0tf1vd3llbdwl[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:31:09Z,"block 95277213, tx 0x34d27b10fc07b430162789bf84584b2d020abec7304482eb24068806ccfaef48"
+domain,7ujni7galhy2l8y6431l[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:32:12Z,"block 95277255, tx 0x908c60c8a55ecbbbfcf2f13de15f7c0ec54222ca86317a7efc1681a19d1a7494"
+domain,832nw30kq5rb0j4onh9tfw[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-10T08:32:27Z,"block 95277265, tx 0x9ace150ec7273593870030af487727215bbca1ecca9eeacd699699c1ba8b66f1"
+domain,browse-veriid[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-12T13:43:20Z,"block 95404873, tx 0xc6df3bace8cf6323ec1a0cdfee229bdfccd5cf4fc0aecc9b6ec3983104f54cee"
+domain,browse-codes-enter[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-14T03:34:56Z,"block 95495722, tx 0x55fe949e228fffb06044cd5927964106c845fdda773d7f9b6fb43cb1071d454f"
+domain,browse-id-enter[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-16T07:16:30Z,"block 95619772, tx 0x09c9052d7c66c12ea03e29e18d927686b514c0e71187fca4f836524ac493c2e9"
+domain,code.nvc-info[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-17T01:58:30Z,"block 95664644, tx 0xefdb7248de3f668720b07dd8d6c563f46db2bd362c445c5502c2467f5f1d2191"
+domain,2h7bybpbc521sa1hbmf0qo[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-17T02:06:29Z,"block 95664963, tx 0xee49bc462170aaf5fa6a5933f65c6ae14fcded98d11de1656068727d0d29b380"
+domain,zgjxvuzn2a9l3vc7qczlom[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-17T02:07:30Z,"block 95665004, tx 0x6dc37b263cb359854cc3d72831abcdc5bff07083bf49c121c2ca5d60c9464a1d"
+domain,p3nqewz0nzrfs50w24qpun[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-17T02:08:32Z,"block 95665045, tx 0x2bef5dd74a63713a75340e213c433ca6421fd0037f20373567985dabce5cc745"
+domain,wvrbkeshcii77eb3urvai[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-17T02:09:33Z,"block 95665086, tx 0x2c023505273c227c63ab437ffdeee1ff0174101e5ae3eb672d7bafaf04202f0b"
+domain,rcyjc64bglyz21olcgtt[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-17T02:10:35Z,"block 95665127, tx 0x1f2914d45f2b4dfb71c9534e1caa2b6aad7a9660c924efce9bb061a2bcc573a0"
+domain,4q7l3aauklpq0bj86rdnvr[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-17T02:11:33Z,"block 95665166, tx 0xe2b7ab50f93a462314b9ce7c77894783d21f678b1ba413a71ead8e709cbed55d"
+domain,auth-code.nvc-info[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-18T02:22:35Z,"block 95723205, tx 0x8b198d45c0827806dcb13730653cc71d7fe04efb7faa001575e7acb929304431"
+domain,verifing-server[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-18T04:09:27Z,"block 95727480, tx 0x0e6bcfd4ef443ccd2e8009f2a3ade7597298e7b3abc7ef1ff952ed5998b5cb58"
+domain,cloud-browse[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-19T13:14:38Z,"block 95806887, tx 0xaa8a0d388e8e30b1918ab02459f41ebd70c504707730758b708ff56820aea941"
+domain,jscdncloude[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-21T00:31:06Z,"block 95891532, tx 0xb27a02822361ed6626f83a98a9a58e694c4853b8ddaff053926d9372c04ef76c"
+domain,id-verfied[.]boats,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-25T01:20:09Z,"block 96123892, tx 0xb12d800529ae5ea50b1dd18a3710cb95651b47c39180cce404ad04860ffc62a3"
+domain,codes.caffe-img[.]com,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-27T01:43:57Z,"block 96240044, tx 0x46761ec3350afbf082c0a265785d11b8a53e0bfb72071b43416a0e1210ba3950"
+domain,ncheck-brows[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-10-29T05:30:02Z,"block 96364282, tx 0x09409068cb07530750814a11d180a971b6707e7e25c5e3318bf815b2187f6483"
+domain,codes.browse-cdn[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-05T00:26:46Z,"block 96755300, tx 0x89ff844979c46b5d11a0a7bb0462b132aa7e059e1a8327f3630dc8412d1cd208"
+domain,jjjducodes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-09T09:26:43Z,"block 97007298, tx 0x9fa02418d7a5cc41134dd3dbf5ee672a4f723d0495d245b1cc6aa3eaaef309cf"
+domain,browse-nnccodes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-10T06:51:00Z,"block 97058669, tx 0x66bc9707c4403459a10eb6047ed66300eff60be8d3307b3f132269cee5b01974"
+domain,browse-cloud[.]codes,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-12T04:45:57Z,"block 97168867, tx 0xd0455293de57419dbacc2daf16265e6cff153943eb3afeeff5ec234a2c483d6b"
+domain,img-codes-cloude[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-19T09:43:26Z,"block 97583958, tx 0x101f000247b7014314dd5cab4477f820b3be1fff2742aef9b04e71f10a1df24c"
+domain,browse-login[.]info,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-25T05:20:55Z,"block 97919057, tx 0xe38159d49d6201b2bb62467d1b659627028c89577a232dd16a524d1c6feb4b5f"
+domain,codes-veri[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-11-28T02:39:16Z,"block 98085385, tx 0x0d132c43dd65d03ba2c6df3f578d0e9b1504866b46f7a894ee0d84a4e9c225f6"
+domain,browse-gh-codes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-02T00:45:23Z,"block 98311226, tx 0x7b09d235177de86e8ae401a120cc909f8104b375858909b97b5e5360f764d5f6"
+domain,cloflare-codes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-08T04:32:34Z,"block 98665901, tx 0xda0299f515521d0aaee216f7bad7b6f4060983921fda22746510e315d8afd8f4"
+domain,browse.older-codes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-14T00:48:10Z,"block 99002515, tx 0x8252dc7acfabb433c2f08d5ea6c2224658a6391f06c2aa7022f84df583a33f7a"
+domain,browse.older-codes1[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-14T04:49:32Z,"block 99012170, tx 0x66ba9ae6370abf2404411a4411ac371b7ff7bba32b9535bc5c16c00bd8d19882"
+domain,browser.older-codes[.]beer,"ErrTraffic panel, set in contract 0xb6bc9e1d",2026-12-14T06:51:52Z,"block 99017063, tx 0xedd0786d38afaa291dacb82fe84c24d5f1d8afac5277fa915a2cf0596db9781d"

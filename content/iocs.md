@@ -13,7 +13,7 @@ Everything here was reported to [abuse.ch](https://abuse.ch/) (ThreatFox, URLhau
 | `hxxps://updpkg[.]net/w/f4683ebb`, `hxxps://dist-cdn[.]net/w/f4683ebb` and the `/f4683ebb`, `/p/f4683ebb` paths | campaign `f4683ebb` staging | ThreatFox |
 | `hxxps://kkhf7a.s[.]gy/172c692dd8ca26cc` | team1 loader fallback | ThreatFox |
 
-The hashes, the wallet module's server paths and the 63 domains the ErrTraffic panel contract has held since June are in the [CSV](/iocs/ottercandy-wallet-module-swaps-recipients.csv).
+The hashes, the wallet module's server paths and the 91 hosts the ErrTraffic panel contract has pointed to since June are in the [CSV](/iocs/ottercandy-wallet-module-swaps-recipients.csv).
 
 ## OtterCandy fake-interview chain and its Polygon resolvers (2026-09 to 2026-12)
 

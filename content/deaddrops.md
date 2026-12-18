@@ -22,3 +22,5 @@ Both CSVs are not defanged; `current` marks the live value.
 Each contract maps a 31-character hex key, the one the loader and the RAT ask for, and a label for the operator, to the same URL.
 
 {{< resolvers >}}
+
+The full history is in two CSVs, rebuilt on every build: every [resolver write](/iocs/ottercandy-resolvers-live.csv) and every [ErrTraffic panel domain](/iocs/errtraffic-panel-domains-live.csv), each with its block and transaction.
