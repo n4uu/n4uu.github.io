@@ -49,30 +49,41 @@ jobs:
         run: |
           set -u
           go install "github.com/n4uu/prowl/cmd/prowl@${PROWL_VERSION}"
-          # Publish fresh data only when every dead drop was read; otherwise
-          # keep the committed snapshot rather than failing the build.
-          if "$(go env GOPATH)/bin/prowl" deaddrop -q -json data/deaddrops.json.new -csv static/iocs/polinrider-c2-live.csv.new; then
+          site=https://n4uu.github.io
+          # Publish fresh data only when every dead drop was read. The public
+          # APIs refuse a request now and then, so try twice; if both fail,
+          # republish what the last good build published rather than the
+          # snapshot committed with the post.
+          polinrider() { "$(go env GOPATH)/bin/prowl" deaddrop -q -json data/deaddrops.json.new -csv static/iocs/polinrider-c2-live.csv.new; }
+          if polinrider || { sleep 30; polinrider; }; then
             mv data/deaddrops.json.new data/deaddrops.json
             mv static/iocs/polinrider-c2-live.csv.new static/iocs/polinrider-c2-live.csv
           else
-            echo "::warning::prowl deaddrop failed; publishing the committed snapshot"
+            echo "::warning::prowl deaddrop failed twice; republishing the last published data"
             rm -f data/deaddrops.json.new static/iocs/polinrider-c2-live.csv.new
+            curl -fsS "$site/data/deaddrops.json" -o data/deaddrops.json.pub && mv data/deaddrops.json.pub data/deaddrops.json || rm -f data/deaddrops.json.pub
+            curl -fsS "$site/iocs/polinrider-c2-live.csv" -o static/iocs/polinrider-c2-live.csv.pub && mv static/iocs/polinrider-c2-live.csv.pub static/iocs/polinrider-c2-live.csv || rm -f static/iocs/polinrider-c2-live.csv.pub
           fi
           # The Polygon resolvers behind the OtterCandy chains and the ErrTraffic
           # panel contract. Scans resume from the last published report, so a
           # build reads the new blocks only, not the whole history.
           prev="$RUNNER_TEMP/deaddrops_ottercandy.prev.json"
-          curl -fsS https://n4uu.github.io/data/deaddrops_ottercandy.json -o "$prev" || cp data/deaddrops_ottercandy.json "$prev"
+          curl -fsS "$site/data/deaddrops_ottercandy.json" -o "$prev" || cp data/deaddrops_ottercandy.json "$prev"
           if "$(go env GOPATH)/bin/prowl" deaddrop -config ottercandy -q -prev "$prev" -json data/deaddrops_ottercandy.json.new -resolvers-csv static/iocs/ottercandy-resolvers-live.csv.new -feeds-csv static/iocs/errtraffic-panel-domains-live.csv.new; then
             mv data/deaddrops_ottercandy.json.new data/deaddrops_ottercandy.json
             mv static/iocs/ottercandy-resolvers-live.csv.new static/iocs/ottercandy-resolvers-live.csv
             mv static/iocs/errtraffic-panel-domains-live.csv.new static/iocs/errtraffic-panel-domains-live.csv
           else
-            echo "::warning::prowl deaddrop -config ottercandy failed; publishing the committed snapshot"
+            echo "::warning::prowl deaddrop -config ottercandy failed; republishing the last published data"
             rm -f data/deaddrops_ottercandy.json.new static/iocs/ottercandy-resolvers-live.csv.new static/iocs/errtraffic-panel-domains-live.csv.new
+            cp "$prev" data/deaddrops_ottercandy.json
+            for f in ottercandy-resolvers-live.csv errtraffic-panel-domains-live.csv; do
+              curl -fsS "$site/iocs/$f" -o "static/iocs/$f.pub" && mv "static/iocs/$f.pub" "static/iocs/$f" || rm -f "static/iocs/$f.pub"
+            done
           fi
-          # Published so the next build can resume from it.
+          # Published so the next build can resume or fall back to them.
           mkdir -p static/data
+          cp data/deaddrops.json static/data/deaddrops.json
           cp data/deaddrops_ottercandy.json static/data/deaddrops_ottercandy.json
 
       - uses: actions/configure-pages@v5
