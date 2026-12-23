@@ -50,6 +50,9 @@ jobs:
           set -u
           go install "github.com/n4uu/prowl/cmd/prowl@${PROWL_VERSION}"
           site=https://n4uu.github.io
+          # Resume from whichever report is newer: the one the last build
+          # published or the one committed with the repository.
+          newest() { python3 -c 'import json,sys; g=lambda p: json.load(open(p)).get("generated",""); sys.exit(0 if g(sys.argv[2]) > g(sys.argv[1]) else 1)' "$1" "$2" && cp "$2" "$1" || true; }
           # Publish fresh data only when every dead drop was read. The public
           # APIs refuse a request now and then, so try twice; if both fail,
           # republish what the last good build published rather than the
@@ -58,6 +61,7 @@ jobs:
           # from a node instead, starting where the last published report ends.
           prpr="$RUNNER_TEMP/deaddrops.prev.json"
           curl -fsS "$site/data/deaddrops.json" -o "$prpr" || cp data/deaddrops.json "$prpr"
+          newest "$prpr" data/deaddrops.json
           polinrider() { "$(go env GOPATH)/bin/prowl" deaddrop -q -prev "$prpr" -json data/deaddrops.json.new -csv static/iocs/polinrider-c2-live.csv.new; }
           if polinrider || { sleep 30; polinrider; }; then
             mv data/deaddrops.json.new data/deaddrops.json
@@ -73,6 +77,7 @@ jobs:
           # build reads the new blocks only, not the whole history.
           prev="$RUNNER_TEMP/deaddrops_ottercandy.prev.json"
           curl -fsS "$site/data/deaddrops_ottercandy.json" -o "$prev" || cp data/deaddrops_ottercandy.json "$prev"
+          newest "$prev" data/deaddrops_ottercandy.json
           if "$(go env GOPATH)/bin/prowl" deaddrop -config ottercandy -q -prev "$prev" -json data/deaddrops_ottercandy.json.new -resolvers-csv static/iocs/ottercandy-resolvers-live.csv.new -feeds-csv static/iocs/errtraffic-panel-domains-live.csv.new; then
             mv data/deaddrops_ottercandy.json.new data/deaddrops_ottercandy.json
             mv static/iocs/ottercandy-resolvers-live.csv.new static/iocs/ottercandy-resolvers-live.csv
