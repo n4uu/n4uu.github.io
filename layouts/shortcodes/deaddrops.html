@@ -9,7 +9,8 @@
 <p>{{ .label }}. {{ .pointers }} pointer transactions, {{ .on_schedule }} of them on the 1000-block schedule{{ with .marker }}, padding <code>{{ . }}</code>{{ end }}.
 {{- if .active }} <strong>Active</strong>: last pointer {{ (time .current.last).Format "2 January 15:04 UTC" }}.
 {{- else }}{{ with .current }} Quiet since {{ (time .last).Format "2 January 2006" }}.{{ end }}{{ end }}
-{{- with .error }} Could not be read on this build: {{ . }}.{{ end }}</p>
+{{- with .error }} Could not be read on this build: {{ . }}.{{ end }}
+{{- if eq .source "schedule" }} Blockscout is refusing requests, so the latest pointers come from the blocks on the 1000-block schedule, read from a node: pointers off the schedule and new transfers since then are not shown.{{ end }}</p>
 {{- if .periods }}
 <table>
 <thead><tr><th>From (UTC)</th><th>To</th><th>Txs</th><th>C2</th></tr></thead>
@@ -36,7 +37,7 @@
 <p>Since 7 October the loaders find their next stage through an Ethereum wallet instead of TRON. Each pointer is a small transaction (500 wei) to an address whose bytes 0-3 are a BSC block number and byte 4 the position of the stage transaction in that block.</p>
 {{- range .bsc_indexes }}
 <h4><code>{{ .address }}</code></h4>
-<p>{{ .pointers }} pointer transactions, {{ .on_schedule }} of them on the 256-block schedule.{{ if .active }} <strong>Active.</strong>{{ end }}{{ with .error }} Could not be fully read on this build: {{ . }}.{{ end }}</p>
+<p>{{ .pointers }} pointer transactions, {{ .on_schedule }} of them on the 256-block schedule.{{ if .active }} <strong>Active.</strong>{{ end }}{{ with .error }} Could not be fully read on this build: {{ . }}.{{ end }}{{ if eq .source "schedule" }} Read from the 256-block schedule only while Blockscout refuses requests.{{ end }}</p>
 {{- if .stages }}
 <table>
 <thead><tr><th>Pointed to (UTC)</th><th>Pointers</th><th>BSC stage</th><th>Writer nonce</th></tr></thead>

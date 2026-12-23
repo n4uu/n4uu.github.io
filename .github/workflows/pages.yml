@@ -45,7 +45,7 @@ jobs:
 
       - name: read the dead drops (public chain APIs only)
         env:
-          PROWL_VERSION: v0.4.0
+          PROWL_VERSION: v0.5.0
         run: |
           set -u
           go install "github.com/n4uu/prowl/cmd/prowl@${PROWL_VERSION}"
@@ -54,7 +54,11 @@ jobs:
           # APIs refuse a request now and then, so try twice; if both fail,
           # republish what the last good build published rather than the
           # snapshot committed with the post.
-          polinrider() { "$(go env GOPATH)/bin/prowl" deaddrop -q -json data/deaddrops.json.new -csv static/iocs/polinrider-c2-live.csv.new; }
+          # When Blockscout refuses, prowl reads the loaders' schedule blocks
+          # from a node instead, starting where the last published report ends.
+          prpr="$RUNNER_TEMP/deaddrops.prev.json"
+          curl -fsS "$site/data/deaddrops.json" -o "$prpr" || cp data/deaddrops.json "$prpr"
+          polinrider() { "$(go env GOPATH)/bin/prowl" deaddrop -q -prev "$prpr" -json data/deaddrops.json.new -csv static/iocs/polinrider-c2-live.csv.new; }
           if polinrider || { sleep 30; polinrider; }; then
             mv data/deaddrops.json.new data/deaddrops.json
             mv static/iocs/polinrider-c2-live.csv.new static/iocs/polinrider-c2-live.csv

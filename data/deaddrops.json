@@ -1,6 +1,6 @@
 {
   "name": "polinrider",
-  "generated": "2026-11-21T17:28:08.693330236Z",
+  "generated": "2026-12-23T16:56:33.282545397Z",
   "nullreceiver": [
     {
       "address": "0xa322e5f3d311d3080e6f0121063e9adc2490ef1a",
@@ -168,13 +168,15 @@
           "value_eth": "0.007",
           "hash": "0xbd4e52d3c10195c499e41ff6632c712bb2b52d3ec89a5523d51ef8659f8a094d"
         }
-      ]
+      ],
+      "source": "schedule",
+      "scanned_to": 26694418
     },
     {
       "address": "0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3",
       "label": "second NullReceiver wallet, in the November 2026 fake-font loaders",
-      "pointers": 347,
-      "on_schedule": 314,
+      "pointers": 578,
+      "on_schedule": 542,
       "marker": "helloipbot!!",
       "periods": [
         {
@@ -232,21 +234,31 @@
           "ip1": "95.135.181.84",
           "ip2": "95.135.181.84",
           "first": "2026-11-12T23:44:35Z",
-          "last": "2026-11-21T14:13:11Z",
-          "txs": 63,
+          "last": "2026-12-09T23:49:11Z",
+          "txs": 195,
           "first_block": 26402232,
-          "last_block": 26464000
+          "last_block": 26596015
+        },
+        {
+          "c2": "95.135.181.103",
+          "ip1": "95.135.181.103",
+          "ip2": "95.135.181.103",
+          "first": "2026-12-10T00:11:47Z",
+          "last": "2026-12-23T15:32:35Z",
+          "txs": 99,
+          "first_block": 26596128,
+          "last_block": 26694000
         }
       ],
       "current": {
-        "c2": "95.135.181.84",
-        "ip1": "95.135.181.84",
-        "ip2": "95.135.181.84",
-        "first": "2026-11-12T23:44:35Z",
-        "last": "2026-11-21T14:13:11Z",
-        "txs": 63,
-        "first_block": 26402232,
-        "last_block": 26464000
+        "c2": "95.135.181.103",
+        "ip1": "95.135.181.103",
+        "ip2": "95.135.181.103",
+        "first": "2026-12-10T00:11:47Z",
+        "last": "2026-12-23T15:32:35Z",
+        "txs": 99,
+        "first_block": 26596128,
+        "last_block": 26694000
       },
       "active": true,
       "transfers": [
@@ -264,15 +276,19 @@
           "value_eth": "0.06",
           "hash": "0x47d8e6eb99887cb4be2f2d9162fe57a233b68e195dd83fbb72845369f1ef2502"
         }
-      ]
+      ],
+      "source": "schedule",
+      "scanned_to": 26694430
     }
   ],
   "bsc_indexes": [
     {
+      "source": "schedule",
+      "scanned_to": 26694431,
       "address": "0x596dcc9fda875309ff85eba09cf5a97d8c7691bb",
       "label": "Ethereum index for BSC stages, from the 7 October 2026 loaders",
-      "pointers": 1290,
-      "on_schedule": 1086,
+      "pointers": 2166,
+      "on_schedule": 1878,
       "stages": [
         {
           "bsc_block": 126083211,
@@ -321,8 +337,8 @@
           "sender": "0x9bc1355344b54dedf3e44296916ed15653844509",
           "nonce": 338,
           "first": "2026-10-22T16:01:59Z",
-          "last": "2026-11-21T16:48:35Z",
-          "pointers": 842
+          "last": "2026-12-23T16:53:47Z",
+          "pointers": 1718
         }
       ],
       "active": true
@@ -397,9 +413,9 @@
     {
       "address": "0x9bc1355344b54dedf3e44296916ed15653844509",
       "label": "writes every BSC stage, to the burn address",
-      "nonce": 351,
+      "nonce": 353,
       "known_nonce": 297,
-      "unaccounted": 51,
+      "unaccounted": 53,
       "indexed": [
         325,
         338
