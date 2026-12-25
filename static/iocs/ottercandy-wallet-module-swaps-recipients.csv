@@ -1,4 +1,5 @@
 type,value,role,first_seen,notes
+ip_port,85.208.158[.]200:5000,team1 panel since 2026-12-11,2026-12-11T10:03:25Z,"key b9f494d3657202f17485afe7292e2aa and label team1 on 0x4917f0f44be927e6e8b5e4c904a9dd98bfae8b76"
 sha256,42d73bc734e5a12da221fbcc95e1b0664dea2af8835ad884ccbd7dc7d6db1b35,"mco_104.js, wallet module (client 104), XOR-wrapped",2026-12-04T01:27:31Z,reports to 13.140.43.237:5000
 sha256,b08581f81146a175a3f12177a6555d9a82450e93fe53c07707e51bf9082a0efe,"d.js, dropper with the team1 resolver embedded",2026-12-04T01:26:56Z,"key b9f494d3657202f17485afe7292e2aa, session 172c692dd8ca26cc"
 sha256,7fa1341462b4f9b1094ee2a0b7dff5a9c8e7116f997cc524fa34f118ddce44e1,"w.cmd, Windows bootstrapper, campaign f4683ebb",2026-12-04T01:26:32Z,source tag LK
@@ -23,7 +24,7 @@ url,hxxps://updpkg[.]net/p/f4683ebb,campaign f4683ebb staging,2026-12-04,
 url,hxxps://dist-cdn[.]net/p/f4683ebb,campaign f4683ebb staging,2026-12-04,
 url,hxxps://updpkg[.]net/n/win-x64.zip,portable Node.js served by the staging host,2026-12-04,
 url,hxxps://kkhf7a.s[.]gy/172c692dd8ca26cc,loader fallback for session 172c692dd8ca26cc,2026-12-04,
-url,hxxp://13.140.43[.]237:5000/api/mmc/report,"team1 panel, wallet module",2026-12-04,
+url,hxxp://13.140.43[.]237:5000/api/mmc/report,"team1 panel until 2026-12-11, wallet module",2026-12-04,
 url,hxxp://13.140.43[.]237:5000/api/mmc/progress,"team1 panel, wallet module",2026-12-04,
 url,hxxp://13.140.43[.]237:5000/api/mmc/txalert,"team1 panel, wallet module",2026-12-04,
 polygon_contract,0x4917f0f44be927e6e8b5e4c904a9dd98bfae8b76,team1 C2 resolver,2026-09-17T13:35:09Z,key b9f494d3657202f17485afe7292e2aa
