@@ -1,7 +1,7 @@
 {{- /* Renders data/deaddrops.json, written by `prowl deaddrop` at build time. */ -}}
 {{- $defang := `\.(\d+)$` -}}
 {{- with site.Data.deaddrops -}}
-<p class="meta">Read from the chains on {{ (time .generated).Format "2 January 2006 at 15:04 UTC" }}. The page is rebuilt every six hours.</p>
+<p class="meta">Read from the chains on {{ (time .generated).Format "2 January 2006 at 15:04 UTC" }}. The page is rebuilt several times a day.</p>
 <h3 id="nullreceiver">NullReceiver wallets (Ethereum)</h3>
 {{- range .nullreceiver }}
 {{- $w := . }}

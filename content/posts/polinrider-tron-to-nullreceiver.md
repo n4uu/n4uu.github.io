@@ -25,7 +25,7 @@ I couldn't read every vendor post in full from where I work, so if something her
 - the variant published on 7 October, whose Ethereum pointers no longer hold an IP but a BSC block and position, which is where the TRON index went and how the Ethereum side connects to the BSC writer from part 1;
 - the wallet that pays for the NullReceiver bot's gas, and what else goes through it;
 - 51 stages the BSC writer published since 7 October that nothing I know points to;
-- a [live page](/deaddrops/) that reads all of it from the chains every six hours, and the tool behind it.
+- a [live page](/deaddrops/) that reads all of it from the chains several times a day, and the tool behind it.
 
 ## How it was analysed
 
@@ -178,7 +178,7 @@ The BSC writer's next nonce today is 351. The last stage a TRON index points to 
 
 ## Watching it
 
-[`prowl deaddrop`](https://github.com/n4uu/prowl#blockchain-dead-drops) reads all four kinds of dead drop in this post and part 1: the NullReceiver wallets, the Ethereum index, the TRON indexes and the writer's nonce. It prints the C2 periods, how many pointers kept to schedule, the ETH that came in and went out, and how many stages are still unaccounted for. It never contacts a C2 or downloads a stage. The [live page](/deaddrops/) is that output, rebuilt every six hours, and the C2 periods are a [CSV](/iocs/polinrider-c2-live.csv).
+[`prowl deaddrop`](https://github.com/n4uu/prowl#blockchain-dead-drops) reads all four kinds of dead drop in this post and part 1: the NullReceiver wallets, the Ethereum index, the TRON indexes and the writer's nonce. It prints the C2 periods, how many pointers kept to schedule, the ETH that came in and went out, and how many stages are still unaccounted for. It never contacts a C2 or downloads a stage. The [live page](/deaddrops/) is that output, rebuilt several times a day, and the C2 periods are a [CSV](/iocs/polinrider-c2-live.csv).
 
 For defenders, three things follow:
 

@@ -26,7 +26,7 @@ What this post adds:
 - the native collector, PrintHost.exe, taken apart;
 - how the wallet module patches five wallet extensions inside Chrome's and Brave's service worker cache, and how it gets around macOS privacy controls by having the browser do the reads and writes;
 - what changed in the RAT between RST's 1.2.2 and the 1.5.5 in this chain;
-- a [live view](/deaddrops/) of all six contracts, read from Polygon every six hours.
+- a [live view](/deaddrops/) of all six contracts, read from Polygon several times a day.
 
 ## How it was analysed
 
@@ -157,7 +157,7 @@ Against RST's description of 1.2.2, the 1.5.5 build keeps the same layout (`~/.v
 
 ## Watching it
 
-`prowl deaddrop -config ottercandy` ([v0.3.0](https://github.com/n4uu/prowl/releases/tag/v0.3.0)) replays every `UrlSet` the six contracts emitted, checks the result against what `get()` returns now, and reads the three operator wallets' nonces, so a new deployment or funding round shows up as a number going up. It only talks to public Polygon nodes. The [live page](/deaddrops/) now includes it, and the full write history is a [CSV](/iocs/ottercandy-resolvers-live.csv) rebuilt every six hours.
+`prowl deaddrop -config ottercandy` ([v0.3.0](https://github.com/n4uu/prowl/releases/tag/v0.3.0)) replays every `UrlSet` the six contracts emitted, checks the result against what `get()` returns now, and reads the three operator wallets' nonces, so a new deployment or funding round shows up as a number going up. It only talks to public Polygon nodes. The [live page](/deaddrops/) now includes it, and the full write history is a [CSV](/iocs/ottercandy-resolvers-live.csv) rebuilt with every build, several times a day.
 
 For defenders:
 

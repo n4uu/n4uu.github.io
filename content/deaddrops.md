@@ -4,7 +4,7 @@ build:
   list: never
 ---
 
-Some DPRK loaders don't carry their C2. They read it from a public blockchain when they run, so the chain says where the operator's servers are right now, and every change the operator made is a dated transaction that can't be taken back. This page is that data, read straight from the chains each time the site builds, every six hours.
+Some DPRK loaders don't carry their C2. They read it from a public blockchain when they run, so the chain says where the operator's servers are right now, and every change the operator made is a dated transaction that can't be taken back. This page is that data, read straight from the chains each time the site builds, several times a day.
 
 It is produced by [`prowl deaddrop`](https://github.com/n4uu/prowl#blockchain-dead-drops), which only talks to Blockscout, TronGrid and public BSC and Polygon nodes. Nothing here comes from the operator's servers, no stage is downloaded, and no address on this page has been contacted. The addresses are rented VPS IPs and get reassigned; use the dates.
 
