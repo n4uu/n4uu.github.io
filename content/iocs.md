@@ -6,6 +6,14 @@ build:
 
 Everything here was reported to [abuse.ch](https://abuse.ch/) (ThreatFox, URLhaus, MalwareBazaar) under this handle. Values are defanged; each post links a CSV.
 
+## ErrTraffic panels on Polygon (2025-12 to 2026-12)
+
+| Indicator | Role | Platform |
+| --- | --- | --- |
+| `0xcaf2c54e400437da717cf215181b170f65187abf` (Polygon) | `admin()` of the panel contract behind team1's ClickFix overlay; writer of 54 `DomainUpdated` contracts | [live page](/deaddrops/#errtraffic) |
+
+Every `DomainUpdated` contract found since December 2025, with its writer and last value, is in the [CSV](/iocs/errtraffic-panel-seller-wallet.csv). The panel domains themselves were already on ThreatFox.
+
 ## OtterCandy ClickFix route and the December wallet module (2026-12)
 
 | Indicator | Role | Platform |
